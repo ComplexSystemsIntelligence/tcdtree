@@ -45,7 +45,7 @@ PBC_LABELS = {"age": "age (years)", "ascites": "ascites", "hepato": "hepatomegal
 
 
 def _fingerprint(df: pd.DataFrame) -> str:
-    return hashlib.sha256(df.to_csv(index=False, float_format="%.10g").encode()).hexdigest()
+    return hashlib.sha256(df.to_csv(index=False, float_format="%.10g", lineterminator="\n").encode()).hexdigest()
 
 
 def load_pbcseq_table(path: Optional[str] = None, download: bool = False) -> pd.DataFrame:
