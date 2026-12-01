@@ -24,8 +24,8 @@ follow-up that reduces to the Kaplan–Meier estimator without splits.
 The package also implements the evaluation protocol of the accompanying paper — alarms
 count only while the object is at risk, lead times are measured on the calendar, policies
 are compared at matched alarm workloads and trained only on labels known at deployment —
-together with the reference policies, the data sets and the reproduction of every
-published result.
+together with the reference policies, the data sets and the scripts that reproduce the
+paper's results on the public data.
 
 | Module | Contents |
 |---|---|
@@ -100,7 +100,7 @@ tcdtree reproduce synthetic pbc oulad     # the main comparison tables against t
 ```
 
 The [`paper/`](paper) folder holds the complete analysis scripts of the paper, which run
-unchanged on the package and recompute every number, table and figure on the public
+unchanged on the package and recompute the numbers, tables and figures on the public
 data (the student-dropout case uses pseudonymised institutional records that cannot be
 shared). See [`paper/README.md`](paper/README.md).
 
