@@ -10,7 +10,7 @@ to the published values:
    tcdtree reproduce oulad               # downloads the OULAD archive once
 
 The ``paper/`` folder of the repository holds the complete analysis scripts. They run unchanged on
-the package (through a two-line ``tcdt.py`` shim) and recompute every number, table and figure on
+the package (through a two-line ``tcdt.py`` shim) and recompute the numbers, tables and figures on
 the public data; ``paper_numbers_r3.py`` compares each of them with the manuscript. The
 student-dropout case uses pseudonymised institutional records that cannot be shared; its scripts
 are included and run when the tables are supplied.

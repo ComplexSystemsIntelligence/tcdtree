@@ -59,8 +59,8 @@ labels known at deployment.
       :link: paper
       :link-type: doc
 
-      Every number of the paper recomputed with the package; ``tcdtree reproduce``
-      for the main tables.
+      The paper's results on the public data recomputed with the package;
+      ``tcdtree reproduce`` for the main tables.
 
    .. grid-item-card:: API reference
       :link: api/index
