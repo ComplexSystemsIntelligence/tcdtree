@@ -1,0 +1,90 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "tcdtree"
+version = "1.0"
+description = "Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets: staged conditional-inference trees whose stages follow the decision times, a censoring-aware hazard mode that reduces to the Kaplan-Meier estimator, timing-aware evaluation (timely sensitivity, lead time, matched alarm workloads), reference cascades, the paper's data sets and a dashboard."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "László Gadár", email = "gadar.laszlo@mk.uni-pannon.hu" },
+  { name = "János Abonyi", email = "janos@abonyilab.com" },
+]
+keywords = ["decision trees", "early warning", "temporal consistency", "discrete-time survival analysis",
+            "conditional inference trees", "censoring", "student dropout", "learning analytics",
+            "interpretable machine learning", "shrinking risk sets"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Education",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Operating System :: OS Independent",
+]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0",
+  "scipy>=1.11",
+  "scikit-learn>=1.3",
+  "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.30"]
+oulad = ["pyarrow>=14"]
+docs = [
+  "sphinx>=7", "pydata-sphinx-theme", "sphinx-gallery>=0.15", "numpydoc", "myst-parser",
+  "sphinx-copybutton", "sphinx-design",
+]
+test = ["pytest>=7", "pytest-cov"]
+all = ["tcdtree[dashboard,oulad]"]
+dev = ["tcdtree[docs,test,dashboard]", "ruff", "build", "twine"]
+
+[project.scripts]
+tcdtree = "tcdtree.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ComplexSystemsIntelligence/tcdtree"
+Documentation = "https://complexsystemsintelligence.github.io/tcdtree"
+Repository = "https://github.com/ComplexSystemsIntelligence/tcdtree"
+Issues = "https://github.com/ComplexSystemsIntelligence/tcdtree/issues"
+Changelog = "https://github.com/ComplexSystemsIntelligence/tcdtree/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/tcdtree"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src/tcdtree", "tests", "examples", "README.md", "LICENSE", "CITATION.cff", "CHANGELOG.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "src/tcdtree"]
+addopts = "-q --doctest-modules --ignore=examples --ignore=docs --ignore=paper --ignore=src/tcdtree/dashboard.py"
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]
+markers = ["slow: long-running reproduction checks", "network: needs internet access"]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["tests/reference", "paper"]
+target-version = "py310"
+src = ["src", "tests", "examples"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "NPY"]
+ignore = ["E741", "B028", "B905", "E731", "UP006", "UP007", "UP035", "UP045"]
+
+[tool.ruff.lint.per-file-ignores]
+"examples/**" = ["E402", "E501", "B018"]
+"paper/**" = ["E", "F", "W", "I", "UP", "B", "NPY"]
+"src/tcdtree/compat.py" = ["F401", "I001"]

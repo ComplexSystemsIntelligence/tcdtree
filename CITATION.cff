@@ -1,0 +1,67 @@
+cff-version: 1.2.0
+message: "If you use tcdtree, please cite the paper and the software as below."
+type: software
+title: "tcdtree: temporally consistent decision trees in Python"
+version: "1.0"
+date-released: 2026-12-01
+license: MIT
+repository-code: "https://github.com/ComplexSystemsIntelligence/tcdtree"
+url: "https://complexsystemsintelligence.github.io/tcdtree"
+authors:
+  - family-names: Gadár
+    given-names: László
+    affiliation: "HUN-REN-PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary"
+  - family-names: Abonyi
+    given-names: János
+    affiliation: "HUN-REN-PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary"
+    orcid: "https://orcid.org/0000-0001-8593-1493"
+keywords:
+  - decision trees
+  - early warning
+  - temporal consistency
+  - discrete-time survival analysis
+  - conditional inference trees
+  - censoring
+  - student dropout
+  - learning analytics
+preferred-citation:
+  type: article
+  title: "Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets"
+  authors:
+    - family-names: Gadár
+      given-names: László
+    - family-names: Abonyi
+      given-names: János
+  year: 2026
+  notes: "Submitted to Big Data and Cognitive Computing"
+references:
+  - type: article
+    title: "Unbiased recursive partitioning: a conditional inference framework"
+    authors:
+      - family-names: Hothorn
+        given-names: Torsten
+      - family-names: Hornik
+        given-names: Kurt
+      - family-names: Zeileis
+        given-names: Achim
+    journal: "Journal of Computational and Graphical Statistics"
+    volume: 15
+    issue: 3
+    start: 651
+    end: 674
+    year: 2006
+    doi: 10.1198/106186006X133933
+  - type: article
+    title: "Open University Learning Analytics dataset"
+    authors:
+      - family-names: Kuzilek
+        given-names: Jakub
+      - family-names: Hlosta
+        given-names: Martin
+      - family-names: Zdrahal
+        given-names: Zdenek
+    journal: "Scientific Data"
+    volume: 4
+    start: 170171
+    year: 2017
+    doi: 10.1038/sdata.2017.171
