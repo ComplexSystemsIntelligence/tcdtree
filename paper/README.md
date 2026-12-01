@@ -5,7 +5,7 @@ estimation on shrinking risk sets.*
 
 This folder holds the analysis scripts of the paper. They were written against one module,
 `tcdt`; the file `tcdt.py` here is a shim that exposes the same names from the installed
-`tcdtree` package, so the scripts run unchanged and every number of the paper is computed by the
+`tcdtree` package, so the scripts run unchanged and the results on the public data are computed by the
 published package.
 
 ## Running
