@@ -10,7 +10,7 @@ tables on the public data and prints them next to the published values:
   Kaplan-Meier estimate),
 * the OULAD hold-out presentation 2014J (the archive is downloaded once).
 
-The complete reproduction of every number, table and figure of the paper is in
+The complete reproduction of the public-data numbers, tables and figures is in
 the ``paper/`` folder of the repository.  Results of the random-forest and
 logistic cascades may differ in the third decimal between hardware platforms
 (scikit-learn's tree building and BLAS are sensitive to floating-point

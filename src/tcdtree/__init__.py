@@ -14,8 +14,8 @@ The package also implements the evaluation protocol of the accompanying paper
 (timely and ahead sensitivity, calendar lead, matched alarm workloads, labels
 known at deployment), the reference policies (tree, logistic and forest
 cascades, landmark survival trees, trees fitted in retrospect and applied at
-the end of the window or online), the data sets and the reproduction of all
-published results.
+the end of the window or online), the data sets and the reproduction of the
+published results on the public data.
 
 Reference: L. Gadár, J. Abonyi, Temporally consistent decision trees for early
 warning and hazard estimation on shrinking risk sets.
