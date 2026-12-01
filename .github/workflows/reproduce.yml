@@ -15,8 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -e . "numpy==2.0.2" "pandas==2.2.2" "scipy==1.14.1" "scikit-learn==1.6.1" "joblib==1.6.0" "matplotlib==3.10.0" pyarrow
