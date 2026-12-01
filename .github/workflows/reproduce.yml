@@ -1,0 +1,33 @@
+# Recompute the paper on the public data with the published package (run by hand).
+# Runs the analysis scripts of paper/ through the package and compares every number
+# with the manuscript; the check table and the result files are kept as artifacts.
+name: reproduce the paper
+
+on:
+  workflow_dispatch:
+    inputs:
+      parts:
+        description: "parts to run (synthetic oulad pbc)"
+        default: "synthetic oulad pbc"
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e . "numpy==2.0.2" "pandas==2.2.2" "scipy==1.14.1" "scikit-learn==1.6.1" "joblib==1.6.0" "matplotlib==3.10.0" pyarrow
+      - name: Run the paper scripts
+        working-directory: paper
+        env:
+          MPLBACKEND: Agg
+          TCDT_REF: ${{ github.workspace }}/paper/reference
+        run: bash run_all.sh ${{ github.event.inputs.parts }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: paper-results
+          path: paper/results_r3/
