@@ -14,11 +14,11 @@ permissions:
 jobs:
   unpack:
     runs-on: ubuntu-latest
-    if: ${{ hashFiles('import.zip') != '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Unpack and commit
         run: |
+          if [ ! -f import.zip ]; then echo "nothing to unpack"; exit 0; fi
           unzip -o -q import.zip -d .
           git rm -q --cached import.zip
           rm import.zip
