@@ -104,11 +104,11 @@ bachelor programme. The first three run from the package alone:
 tcdtree reproduce synthetic pbc oulad     # the main comparison tables against the published values
 ```
 
-The [`paper/`](paper) folder holds the complete analysis scripts, which run unchanged on
+The [`paper/`](https://github.com/ComplexSystemsIntelligence/tcdtree/tree/main/paper) folder holds the complete analysis scripts, which run unchanged on
 the package and recompute the numbers, tables and figures on the public data (the
 student-dropout records are pseudonymised institutional data that cannot be shared).
 See the [applications page](https://complexsystemsintelligence.github.io/tcdtree/applications.html)
-of the documentation and [`paper/README.md`](paper/README.md).
+of the documentation and [`paper/README.md`](https://github.com/ComplexSystemsIntelligence/tcdtree/blob/main/paper/README.md).
 
 ## Documentation
 
