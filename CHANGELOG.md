@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0 (2026-12) — first release
+## 1.0 (2026-12-02) — first release
 
 * The temporally consistent decision tree (`TCDT`) of Gadár and Abonyi: a single staged tree whose
   stages follow the decision times, grown by conditional inference inside each stage on the objects
@@ -19,7 +19,8 @@
 * `StagedData`: state tables of a shrinking risk set from lists of tables, wide tables or raw event logs.
 * Data sets: the key-task and path-dependent (H, P) synthetic processes, the PBC sequential data
   (bundled, verified by fingerprint) and OULAD (downloaded once, verified by SHA-256).
-* `tcdtree reproduce`: the main comparison tables of the paper against the published values; the
-  `paper/` folder recomputes every number of the paper with the package.
+* Illustrative applications of the article (synthetic processes, online learning, clinical follow-up,
+  student dropout): `tcdtree reproduce` prints the main comparison tables next to the published
+  values, and the `paper/` folder recomputes the results of the article on the public data.
 * Interactive Streamlit dashboard (`tcdtree dashboard`), Sphinx documentation with an example gallery,
   and a Colab notebook.
