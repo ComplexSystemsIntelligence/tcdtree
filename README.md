@@ -93,16 +93,22 @@ Choose a data set (synthetic processes, PBC, OULAD or your own event log), set t
 parameters, read the tree and its rules, compare it with the reference policies, follow
 the decisions about a single object and inspect the hazard mode.
 
-## Reproducing the paper
+## Illustrative applications
+
+The accompanying article illustrates the method on four processes: synthetic processes
+that isolate the retrospective trap and path dependence, early warning in online learning
+(OULAD), hazard estimation on censored clinical follow-up (PBC) and student dropout in a
+bachelor programme. The first three run from the package alone:
 
 ```bash
 tcdtree reproduce synthetic pbc oulad     # the main comparison tables against the published values
 ```
 
-The [`paper/`](paper) folder holds the complete analysis scripts of the paper, which run
-unchanged on the package and recompute the numbers, tables and figures on the public
-data (the student-dropout case uses pseudonymised institutional records that cannot be
-shared). See [`paper/README.md`](paper/README.md).
+The [`paper/`](paper) folder holds the complete analysis scripts, which run unchanged on
+the package and recompute the numbers, tables and figures on the public data (the
+student-dropout records are pseudonymised institutional data that cannot be shared).
+See the [applications page](https://complexsystemsintelligence.github.io/tcdtree/applications.html)
+of the documentation and [`paper/README.md`](paper/README.md).
 
 ## Documentation
 
