@@ -55,12 +55,12 @@ labels known at deployment.
       Fit, read and compare trees interactively on the paper's data or on your own
       event log.
 
-   .. grid-item-card:: Reproducing the paper
-      :link: paper
+   .. grid-item-card:: Illustrative applications
+      :link: applications
       :link-type: doc
 
-      The paper's results on the public data recomputed with the package;
-      ``tcdtree reproduce`` for the main tables.
+      Synthetic processes, online learning, clinical follow-up and student dropout,
+      and how the results of the article are recomputed.
 
    .. grid-item-card:: API reference
       :link: api/index
@@ -78,7 +78,7 @@ labels known at deployment.
    protocol
    auto_examples/index
    dashboard
-   paper
+   applications
    api/index
    citing
    changelog
