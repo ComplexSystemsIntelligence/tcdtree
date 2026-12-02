@@ -3,6 +3,8 @@
 # tcdtree: temporally consistent decision trees
 
 [![tests](https://github.com/ComplexSystemsIntelligence/tcdtree/actions/workflows/ci.yml/badge.svg)](https://github.com/ComplexSystemsIntelligence/tcdtree/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/tcdtree.svg)](https://pypi.org/project/tcdtree/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24734689.svg)](https://doi.org/10.5281/zenodo.24734689)
 [![docs](https://img.shields.io/badge/docs-gallery%20%2B%20API-285780)](https://complexsystemsintelligence.github.io/tcdtree)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ComplexSystemsIntelligence/tcdtree/blob/main/notebooks/tcdtree_tour.ipynb)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ComplexSystemsIntelligence/tcdtree/blob/main/LICENSE)
@@ -121,7 +123,7 @@ If you use tcdtree, please cite the paper and the software (see `CITATION.cff`):
 
 > L. Gadár, J. Abonyi, Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets (submitted, 2026).
 >
-> L. Gadár, J. Abonyi, *tcdtree: temporally consistent decision trees in Python*, version 1.0, 2026. https://github.com/ComplexSystemsIntelligence/tcdtree
+> L. Gadár, J. Abonyi, *tcdtree: temporally consistent decision trees in Python*, version 1.0, Zenodo, 2026. https://doi.org/10.5281/zenodo.24734690
 
 ## Acknowledgments
 

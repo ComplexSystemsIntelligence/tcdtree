@@ -4,6 +4,14 @@ type: software
 title: "tcdtree: temporally consistent decision trees in Python"
 version: "1.0"
 date-released: 2026-12-02
+doi: 10.5281/zenodo.24734689
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24734689
+    description: "All versions (concept DOI)"
+  - type: doi
+    value: 10.5281/zenodo.24734690
+    description: "Version 1.0"
 license: MIT
 repository-code: "https://github.com/ComplexSystemsIntelligence/tcdtree"
 url: "https://complexsystemsintelligence.github.io/tcdtree"
