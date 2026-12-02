@@ -1,7 +1,7 @@
-# Recompute the paper on the public data with the published package (run by hand).
+# Recompute the illustrative applications of the article on the public data (run by hand).
 # Runs the analysis scripts of paper/ through the package and compares every number
 # with the manuscript; the check table and the result files are kept as artifacts.
-name: reproduce the paper
+name: illustrative applications (full rerun)
 
 on:
   workflow_dispatch:
