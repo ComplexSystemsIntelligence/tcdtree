@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.load\_oulad
+============================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: load_oulad
+
+.. include:: tcdtree.datasets.load_oulad.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

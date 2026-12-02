@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>tcdtree.tree.TCDT &#8212; tcdtree</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=1accd86b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/generated/tcdtree.tree.TCDT';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+    <link rel="next" title="tcdtree.tree.SingleTree" href="tcdtree.tree.SingleTree.html" />
+    <link rel="prev" title="The staged tree" href="../tree.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">tcdtree</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class=" current active">
+  <a class="nav-link dropdown-item nav-internal" href="../index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="../index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="current nav bd-sidenav">
+<li class="toctree-l1 current active has-children"><a class="reference internal" href="../tree.html">The staged tree</a><details open="open"><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul class="current">
+<li class="toctree-l2 current active"><a aria-current="page" class="current reference internal" href="#">tcdtree.tree.TCDT</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tree.SingleTree.html">tcdtree.tree.SingleTree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tree.cascade_predict.html">tcdtree.tree.cascade_predict</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tree.tree_to_dict.html">tcdtree.tree.tree_to_dict</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tree.node_to_dict.html">tcdtree.tree.node_to_dict</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tree.node_from_dict.html">tcdtree.tree.node_from_dict</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../ctree.html">Conditional-inference growth</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.Node.html">tcdtree.ctree.Node</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.Params.html">tcdtree.ctree.Params</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.association_tests.html">tcdtree.ctree.association_tests</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.best_cut.html">tcdtree.ctree.best_cut</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.logrank_scores.html">tcdtree.ctree.logrank_scores</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.km_interval_hazard.html">tcdtree.ctree.km_interval_hazard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.grow.html">tcdtree.ctree.grow</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.route.html">tcdtree.ctree.route</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.leaves.html">tcdtree.ctree.leaves</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.assign.html">tcdtree.ctree.assign</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.FLAG.html">tcdtree.ctree.FLAG</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.DEFER.html">tcdtree.ctree.DEFER</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.ctree.CLEAR.html">tcdtree.ctree.CLEAR</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../data.html">Staged data</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.StagedData.html">tcdtree.data.StagedData</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.subset.html">tcdtree.data.subset</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.last_stage_of.html">tcdtree.data.last_stage_of</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.retrospective_table.html">tcdtree.data.retrospective_table</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.time_of_retrospective.html">tcdtree.data.time_of_retrospective</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.stage_events.html">tcdtree.data.stage_events</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.person_period.html">tcdtree.data.person_period</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.landmark_person_period.html">tcdtree.data.landmark_person_period</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.data.impute_median.html">tcdtree.data.impute_median</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../policies.html">Policies and protocol</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.run_policies.html">tcdtree.policies.run_policies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.repeated_cv.html">tcdtree.policies.repeated_cv</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.predict_online_wide.html">tcdtree.policies.predict_online_wide</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.landmark_horizon_risk.html">tcdtree.policies.landmark_horizon_risk</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.horizon_risk_from_hazard_tree.html">tcdtree.policies.horizon_risk_from_hazard_tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.choose_tau_for_capacity.html">tcdtree.policies.choose_tau_for_capacity</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.wide_table_builder.html">tcdtree.policies.wide_table_builder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.compare_policies.html">tcdtree.policies.compare_policies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.POLICIES.html">tcdtree.policies.POLICIES</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.POLICY_LABELS.html">tcdtree.policies.POLICY_LABELS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.TIME_RESPECTING.html">tcdtree.policies.TIME_RESPECTING</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.policies.EXTRA_COLUMNS.html">tcdtree.policies.EXTRA_COLUMNS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../metrics.html">Measures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.classification_metrics.html">tcdtree.metrics.classification_metrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.timeliness_metrics.html">tcdtree.metrics.timeliness_metrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.lead_time_metrics.html">tcdtree.metrics.lead_time_metrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.alarm_rate.html">tcdtree.metrics.alarm_rate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.event_fate.html">tcdtree.metrics.event_fate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.interval_brier.html">tcdtree.metrics.interval_brier</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.concordance_index.html">tcdtree.metrics.concordance_index</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.metrics.kaplan_meier.html">tcdtree.metrics.kaplan_meier</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../evaluation.html">Resampling</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.evaluation.bootstrap_weights.html">tcdtree.evaluation.bootstrap_weights</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.evaluation.bootstrap_metrics.html">tcdtree.evaluation.bootstrap_metrics</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.evaluation.percentile_interval.html">tcdtree.evaluation.percentile_interval</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.evaluation.paired_differences.html">tcdtree.evaluation.paired_differences</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.evaluation.operating_curve.html">tcdtree.evaluation.operating_curve</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../hazard.html">Hazard mode</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.hazard.hazard_predictions.html">tcdtree.hazard.hazard_predictions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.hazard.score_hazards.html">tcdtree.hazard.score_hazards</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.hazard.life_table.html">tcdtree.hazard.life_table</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../structure.html">Structure of a policy</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.tci.html">tcdtree.structure.tci</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.decision_signature.html">tcdtree.structure.decision_signature</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.relevant_splits.html">tcdtree.structure.relevant_splits</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.questions_to_leaf.html">tcdtree.structure.questions_to_leaf</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.rule_paths.html">tcdtree.structure.rule_paths</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.structure_tcdt.html">tcdtree.structure.structure_tcdt</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.structure_cascade.html">tcdtree.structure.structure_cascade</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.structure.iter_splits.html">tcdtree.structure.iter_splits</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../datasets.html">Data sets</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.data_home.html">tcdtree.datasets.data_home</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.fetch.html">tcdtree.datasets.fetch</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.load_toy.html">tcdtree.datasets.load_toy</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.make_key_task_process.html">tcdtree.datasets.make_key_task_process</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.make_path_process.html">tcdtree.datasets.make_path_process</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.simulate.html">tcdtree.datasets.simulate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.simulate_paths.html">tcdtree.datasets.simulate_paths</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.load_pbcseq.html">tcdtree.datasets.load_pbcseq</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.load_pbcseq_table.html">tcdtree.datasets.load_pbcseq_table</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.load_oulad.html">tcdtree.datasets.load_oulad</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.PBC_FEATURES.html">tcdtree.datasets.PBC_FEATURES</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.PBC_LABELS.html">tcdtree.datasets.PBC_LABELS</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.PBC_TIMES.html">tcdtree.datasets.PBC_TIMES</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.OULAD_FEATURES.html">tcdtree.datasets.OULAD_FEATURES</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.datasets.OULAD_TIMES.html">tcdtree.datasets.OULAD_TIMES</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../viz.html">Figures</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.plot_tree.html">tcdtree.viz.plot_tree</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.plot_fate.html">tcdtree.viz.plot_fate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.plot_risk_sets.html">tcdtree.viz.plot_risk_sets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.plot_survival_paths.html">tcdtree.viz.plot_survival_paths</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.plot_operating_curve.html">tcdtree.viz.plot_operating_curve</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.PALETTE.html">tcdtree.viz.PALETTE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.viz.STAGE_COLORS.html">tcdtree.viz.STAGE_COLORS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../tikz.html">TikZ export</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tikz.tree_to_tikz.html">tcdtree.tikz.tree_to_tikz</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tikz.layout.html">tcdtree.tikz.layout</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tikz.PREAMBLE_COLORS.html">tcdtree.tikz.PREAMBLE_COLORS</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../tpt.html">Time-penalised tree</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tpt.sklearn_tree_to_node.html">tcdtree.tpt.sklearn_tree_to_node</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tpt.tpt_features_group.html">tcdtree.tpt.tpt_features_group</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tpt.fit_tpt.html">tcdtree.tpt.fit_tpt</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.tpt.run_tpt.html">tcdtree.tpt.run_tpt</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../reproduce.html">Reproduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.reproduce.reproduce_synthetic.html">tcdtree.reproduce.reproduce_synthetic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.reproduce.reproduce_pbc.html">tcdtree.reproduce.reproduce_pbc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.reproduce.reproduce_oulad.html">tcdtree.reproduce.reproduce_oulad</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.reproduce.reproduce.html">tcdtree.reproduce.reproduce</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tcdtree.reproduce.PAPER.html">tcdtree.reproduce.PAPER</a></li>
+</ul>
+</details></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">API reference</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="../tree.html" class="nav-link">The staged tree</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">tcdtree.tree.TCDT</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="tcdtree-tree-tcdt">
+<h1>tcdtree.tree.TCDT<a class="headerlink" href="#tcdtree-tree-tcdt" title="Link to this heading">#</a></h1>
+<dl class="py class">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT">
+<span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">tcdtree.tree.</span></span><span class="sig-name descname"><span class="pre">TCDT</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">params</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'warning'</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT" title="Link to this definition">#</a></dt>
+<dd><p>Bases: <a class="reference external" href="https://docs.python.org/3/builtins/functions.html#object" title="(in Python v3.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a></p>
+<p>Temporally consistent decision tree.</p>
+<p>A single binary tree organised in stages, one per decision time.  The splits
+of stage <code class="docutils literal notranslate"><span class="pre">k</span></code> test only variables known at <code class="docutils literal notranslate"><span class="pre">t_k</span></code>; the subtree of a stage is
+grown on the objects that earlier stages left undecided and that are still
+at risk; every cell raises the alarm (FLAG), defers the decision to the next
+decision time (DEFER) or, at the last decision time, clears the object
+(CLEAR).  Within a stage the tree is grown by conditional inference.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl class="simple">
+<dt><strong>params</strong><span class="classifier">Params or dict, optional</span></dt><dd><p>Growth and warning parameters; keyword arguments override single fields
+(<code class="docutils literal notranslate"><span class="pre">alpha</span></code>, <code class="docutils literal notranslate"><span class="pre">minsplit</span></code>, <code class="docutils literal notranslate"><span class="pre">minbucket</span></code>, <code class="docutils literal notranslate"><span class="pre">maxdepth</span></code>, <code class="docutils literal notranslate"><span class="pre">tau</span></code>,
+<code class="docutils literal notranslate"><span class="pre">bonferroni</span></code>).</p>
+</dd>
+<dt><strong>mode</strong><span class="classifier">{“warning”, “hazard”}</span></dt><dd><p><code class="docutils literal notranslate"><span class="pre">&quot;warning&quot;</span></code>: one target per object (event within the horizon); FLAG
+cells are final and DEFER cells are refined at the next decision time on
+the objects still at risk.  <code class="docutils literal notranslate"><span class="pre">&quot;hazard&quot;</span></code>: one target per object and stage
+(event in the period that follows <code class="docutils literal notranslate"><span class="pre">t_k</span></code>); no cell is final, so the
+stages form a nested partition of the successive risk sets and the cell
+values are discrete-time (Kaplan-Meier) hazards.</p>
+</dd>
+</dl>
+</dd>
+</dl>
+<p class="rubric">Examples</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span><span class="w"> </span><span class="nn">tcdtree</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">tc</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">data</span> <span class="o">=</span> <span class="n">tc</span><span class="o">.</span><span class="n">datasets</span><span class="o">.</span><span class="n">make_key_task_process</span><span class="p">(</span><span class="n">n</span><span class="o">=</span><span class="mi">500</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span> <span class="o">=</span> <span class="n">tc</span><span class="o">.</span><span class="n">TCDT</span><span class="p">(</span><span class="n">maxdepth</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="o">.</span><span class="n">fit</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">model</span><span class="o">.</span><span class="n">summary</span><span class="p">()[</span><span class="s2">"tci"</span><span class="p">]</span>
+<span class="go">1.0</span>
+</pre></div>
+</div>
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.explain">
+<span class="sig-name descname"><span class="pre">explain</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object_id</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">X</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.explain"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.explain" title="Link to this definition">#</a></dt>
+<dd><p>The path of one object: every test it answered and its final action.</p>
+<p>Returns one row per split test (decision time, variable, value, threshold,
+answer) and a last row with the action of the cell reached.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.fit">
+<span class="sig-name descname"><span class="pre">fit</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">time</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">interval_length</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.fit"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.fit" title="Link to this definition">#</a></dt>
+<dd><p>Fit the staged tree.</p>
+<dl class="field-list simple">
+<dt class="field-odd">Parameters<span class="colon">:</span></dt>
+<dd class="field-odd"><dl class="simple">
+<dt><strong>X</strong><span class="classifier">StagedData or list of DataFrame</span></dt><dd><p><code class="docutils literal notranslate"><span class="pre">X[k-1]</span></code>: state vectors known at <code class="docutils literal notranslate"><span class="pre">t_k</span></code>, one row per object at risk at
+<code class="docutils literal notranslate"><span class="pre">t_k</span></code> (index = object id).  With a <code class="xref py py-class docutils literal notranslate"><span class="pre">StagedData</span></code> the targets are
+taken from it when <code class="docutils literal notranslate"><span class="pre">y</span></code> is not given.</p>
+</dd>
+<dt><strong>y</strong><span class="classifier">Series or list of Series</span></dt><dd><p>Warning mode: the target of every object (objects without a resolved
+target must not appear in <code class="docutils literal notranslate"><span class="pre">X</span></code>).  Hazard mode: one Series per stage,
+indexed like <code class="docutils literal notranslate"><span class="pre">X[k-1]</span></code>.</p>
+</dd>
+<dt><strong>time</strong><span class="classifier">list of Series, optional</span></dt><dd><p>Hazard mode with censoring inside the periods: time from <code class="docutils literal notranslate"><span class="pre">t_k</span></code> to the
+event or to censoring, or the period length if the object is still
+present at <code class="docutils literal notranslate"><span class="pre">t_{k+1}</span></code>.  An object censored inside period <code class="docutils literal notranslate"><span class="pre">k</span></code> belongs
+to <code class="docutils literal notranslate"><span class="pre">X[k-1]</span></code> but not to <code class="docutils literal notranslate"><span class="pre">X[k]</span></code>.</p>
+</dd>
+<dt><strong>interval_length</strong><span class="classifier">list of float, optional</span></dt><dd><p>Period lengths (required with <code class="docutils literal notranslate"><span class="pre">time</span></code>).</p>
+</dd>
+</dl>
+</dd>
+</dl>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.hazards">
+<span class="sig-name descname"><span class="pre">hazards</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.hazards"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.hazards" title="Link to this definition">#</a></dt>
+<dd><p>Hazard mode: cell hazard of every object at every stage it is at risk.</p>
+<p>Columns <code class="docutils literal notranslate"><span class="pre">h1..hK</span></code> (NaN after the object has left).  An object reaching a
+cell without subtree receives the pooled hazard of the next stage; their
+number is stored in <code class="docutils literal notranslate"><span class="pre">n_fallback_</span></code>.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.nodes">
+<span class="sig-name descname"><span class="pre">nodes</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.nodes"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.nodes" title="Link to this definition">#</a></dt>
+<dd><p>All nodes of the staged tree, depth first.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.plot">
+<span class="sig-name descname"><span class="pre">plot</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ax</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kw</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.plot"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.plot" title="Link to this definition">#</a></dt>
+<dd><p>Draw the staged tree with matplotlib (see <a class="reference internal" href="tcdtree.viz.plot_tree.html#tcdtree.viz.plot_tree" title="tcdtree.viz.plot_tree"><code class="xref py py-func docutils literal notranslate"><span class="pre">tcdtree.viz.plot_tree()</span></code></a>).</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.predict">
+<span class="sig-name descname"><span class="pre">predict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.predict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.predict" title="Link to this definition">#</a></dt>
+<dd><p>Online application.</p>
+<p>Every object enters at <code class="docutils literal notranslate"><span class="pre">t_1</span></code> and moves on while it is deferred and still
+present in the next risk set.  Returns a DataFrame indexed by object with
+columns <code class="docutils literal notranslate"><span class="pre">pred</span></code> (1 = alarm raised), <code class="docutils literal notranslate"><span class="pre">stage</span></code> (decision time of the last
+cell reached, the alarm time if flagged), <code class="docutils literal notranslate"><span class="pre">action</span></code>, <code class="docutils literal notranslate"><span class="pre">leaf</span></code> (cell id)
+and <code class="docutils literal notranslate"><span class="pre">risk</span></code> (training risk of that cell).</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.predict_slow">
+<span class="sig-name descname"><span class="pre">predict_slow</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.predict_slow"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.predict_slow" title="Link to this definition">#</a></dt>
+<dd><p>Object-by-object version of <a class="reference internal" href="#tcdtree.tree.TCDT.predict" title="tcdtree.tree.TCDT.predict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">predict()</span></code></a>, kept as a readable reference.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.questions">
+<span class="sig-name descname"><span class="pre">questions</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.questions"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.questions" title="Link to this definition">#</a></dt>
+<dd><p>Number of split tests applied to every object until its final decision.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.rules">
+<span class="sig-name descname"><span class="pre">rules</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">digits</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">3</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.rules"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.rules" title="Link to this definition">#</a></dt>
+<dd><p>All decision rules of the staged tree, one row per final cell.</p>
+<p>A rule lists the conditions in the order in which they are checked, each
+with its decision time, and the decision of the cell it leads to.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.stage_hazards">
+<span class="sig-name descname"><span class="pre">stage_hazards</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.stage_hazards"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.stage_hazards" title="Link to this definition">#</a></dt>
+<dd><p>Hazard of every period pooled over the cells of the stage.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.summary">
+<span class="sig-name descname"><span class="pre">summary</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.summary"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.summary" title="Link to this definition">#</a></dt>
+<dd><p>Splits, decision cells, alarm cells, temporal consistency index and
+the number of splits that change an action or a later rule.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.survival">
+<span class="sig-name descname"><span class="pre">survival</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">X</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.survival"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.survival" title="Link to this definition">#</a></dt>
+<dd><p>Hazard mode: estimated probability of no event beyond <code class="docutils literal notranslate"><span class="pre">t_{k+1}</span></code>.</p>
+<p><code class="docutils literal notranslate"><span class="pre">S_k</span> <span class="pre">=</span> <span class="pre">prod_{j</span> <span class="pre">&lt;=</span> <span class="pre">k}</span> <span class="pre">(1</span> <span class="pre">-</span> <span class="pre">h_j)</span></code> along the cells of the object; the
+cells become known one decision time after the other, so the columns
+<code class="docutils literal notranslate"><span class="pre">S1..SK</span></code> describe the course of an object as it unfolds.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.to_dict">
+<span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.to_dict"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.to_dict" title="Link to this definition">#</a></dt>
+<dd><p>Complete, JSON-serialisable description of the fitted tree.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.to_text">
+<span class="sig-name descname"><span class="pre">to_text</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fmt</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.to_text"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.to_text" title="Link to this definition">#</a></dt>
+<dd><p>Indented rule listing of the whole staged tree.</p>
+</dd></dl>
+
+<dl class="py method">
+<dt class="sig sig-object py" id="tcdtree.tree.TCDT.to_tikz">
+<span class="sig-name descname"><span class="pre">to_tikz</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kw</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../../_modules/tcdtree/tree.html#TCDT.to_tikz"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#tcdtree.tree.TCDT.to_tikz" title="Link to this definition">#</a></dt>
+<dd><p>TikZ code of the staged tree (see <a class="reference internal" href="tcdtree.tikz.tree_to_tikz.html#tcdtree.tikz.tree_to_tikz" title="tcdtree.tikz.tree_to_tikz"><code class="xref py py-func docutils literal notranslate"><span class="pre">tcdtree.tikz.tree_to_tikz()</span></code></a>).</p>
+</dd></dl>
+
+</dd></dl>
+
+<div class="clearer"></div></section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../tree.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">The staged tree</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="tcdtree.tree.SingleTree.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">tcdtree.tree.SingleTree</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT"><code class="docutils literal notranslate"><span class="pre">TCDT</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.explain"><code class="docutils literal notranslate"><span class="pre">TCDT.explain()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.fit"><code class="docutils literal notranslate"><span class="pre">TCDT.fit()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.hazards"><code class="docutils literal notranslate"><span class="pre">TCDT.hazards()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.nodes"><code class="docutils literal notranslate"><span class="pre">TCDT.nodes()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.plot"><code class="docutils literal notranslate"><span class="pre">TCDT.plot()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.predict"><code class="docutils literal notranslate"><span class="pre">TCDT.predict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.predict_slow"><code class="docutils literal notranslate"><span class="pre">TCDT.predict_slow()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.questions"><code class="docutils literal notranslate"><span class="pre">TCDT.questions()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.rules"><code class="docutils literal notranslate"><span class="pre">TCDT.rules()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.stage_hazards"><code class="docutils literal notranslate"><span class="pre">TCDT.stage_hazards()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.summary"><code class="docutils literal notranslate"><span class="pre">TCDT.summary()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.survival"><code class="docutils literal notranslate"><span class="pre">TCDT.survival()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.to_dict"><code class="docutils literal notranslate"><span class="pre">TCDT.to_dict()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.to_text"><code class="docutils literal notranslate"><span class="pre">TCDT.to_text()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#tcdtree.tree.TCDT.to_tikz"><code class="docutils literal notranslate"><span class="pre">TCDT.to_tikz()</span></code></a></li>
+</ul>
+</li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../../_sources/api/generated/tcdtree.tree.TCDT.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, László Gadár, János Abonyi.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

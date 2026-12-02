@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.kaplan\_meier
+=============================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: kaplan_meier
+
+.. include:: tcdtree.metrics.kaplan_meier.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

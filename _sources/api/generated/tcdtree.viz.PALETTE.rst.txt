@@ -1,0 +1,6 @@
+﻿tcdtree.viz.PALETTE
+===================
+
+.. currentmodule:: tcdtree.viz
+
+.. autodata:: PALETTE

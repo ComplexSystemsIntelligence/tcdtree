@@ -1,0 +1,12 @@
+﻿tcdtree.data.person\_period
+===========================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: person_period
+
+.. include:: tcdtree.data.person_period.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

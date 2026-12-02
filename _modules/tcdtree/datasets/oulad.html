@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tcdtree.datasets.oulad &#8212; tcdtree</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../../_static/custom.css?v=1accd86b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../../_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="../../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/tcdtree/datasets/oulad';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../../_static/new-tab.js?v=4c3773f5"></script>
+    <link rel="icon" href="../../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../../genindex.html" />
+    <link rel="search" title="Search" href="../../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0" />
+  
+    
+    <script src="../../../_static/searchtools.js"></script>
+    <script src="../../../_static/language_data.js"></script>
+    <script src="../../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">tcdtree</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../../index.html" class="nav-link">Module code</a></li>
+    
+    
+    <li class="breadcrumb-item"><a href="../datasets.html" class="nav-link">tcdtree.datasets</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">tcdtree.datasets.oulad</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for tcdtree.datasets.oulad</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Open University Learning Analytics Dataset (OULAD) as staged data.</span>
+
+<span class="sd">The OULAD (Kuzilek, Hlosta and Zdrahal 2017, CC BY 4.0) records 32,593</span>
+<span class="sd">registrations of students in seven distance-learning modules, with their</span>
+<span class="sd">interactions in the virtual learning environment (VLE) and their assessments.</span>
+<span class="sd">A registration is an object, decisions are taken 30, 60, 120 and 180 days after</span>
+<span class="sd">the start of the module, and a registration is at risk as long as the student</span>
+<span class="sd">has not unregistered.  Registrations withdrawn before the start are excluded.</span>
+<span class="sd">The event is a final result of withdrawn or fail.</span>
+
+<span class="sd">Ten state variables describe activity and assessment up to each decision time;</span>
+<span class="sd">every one is computed from records dated no later than the decision time:</span>
+<span class="sd">clicks and active days in total and in the preceding 30 days, clicks before</span>
+<span class="sd">the start, assessments due and submitted, their share, the mean score and late</span>
+<span class="sd">submissions.  No demographic variable is used.</span>
+
+<span class="sd">The archive (UCI Machine Learning Repository, data set 349) is downloaded once</span>
+<span class="sd">into the data folder (:func:`tcdtree.datasets.data_home`) and checked against</span>
+<span class="sd">the SHA-256 of the archive analysed in the paper.</span>
+<span class="sd">"""</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">zipfile</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">pathlib</span><span class="w"> </span><span class="kn">import</span> <span class="n">Path</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dict</span><span class="p">,</span> <span class="n">Optional</span><span class="p">,</span> <span class="n">Sequence</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">..data</span><span class="w"> </span><span class="kn">import</span> <span class="n">StagedData</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">._fetch</span><span class="w"> </span><span class="kn">import</span> <span class="n">data_home</span><span class="p">,</span> <span class="n">fetch</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"load_oulad"</span><span class="p">,</span> <span class="s2">"OULAD_TIMES"</span><span class="p">,</span> <span class="s2">"OULAD_FEATURES"</span><span class="p">,</span> <span class="s2">"OULAD_URL"</span><span class="p">,</span> <span class="s2">"OULAD_SHA256"</span><span class="p">,</span> <span class="s2">"oulad_features"</span><span class="p">]</span>
+
+<span class="n">OULAD_URL</span> <span class="o">=</span> <span class="s2">"https://archive.ics.uci.edu/static/public/349/open+university+learning+analytics+dataset.zip"</span>
+<span class="n">OULAD_SHA256</span> <span class="o">=</span> <span class="s2">"f2ed1902616c1fe8d2824d872c0b7d2d72be435bf0124d077044fe4be2c6d3e4"</span>
+<span class="c1">#: Decision times, days from the start of the module.</span>
+<span class="n">OULAD_TIMES</span> <span class="o">=</span> <span class="p">(</span><span class="mi">30</span><span class="p">,</span> <span class="mi">60</span><span class="p">,</span> <span class="mi">120</span><span class="p">,</span> <span class="mi">180</span><span class="p">)</span>
+<span class="n">TRAIN_PRESENTATIONS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"2013B"</span><span class="p">,</span> <span class="s2">"2013J"</span><span class="p">,</span> <span class="s2">"2014B"</span><span class="p">)</span>
+<span class="n">TEST_PRESENTATIONS</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"2014J"</span><span class="p">,)</span>
+<span class="n">KEY</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"code_module"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">,</span> <span class="s2">"id_student"</span><span class="p">]</span>
+<span class="c1">#: State variables and their readable names.</span>
+<span class="n">OULAD_FEATURES</span> <span class="o">=</span> <span class="p">{</span>
+    <span class="s2">"clicks_total"</span><span class="p">:</span> <span class="s2">"VLE clicks to date"</span><span class="p">,</span>
+    <span class="s2">"clicks_30d"</span><span class="p">:</span> <span class="s2">"VLE clicks in the last 30 days"</span><span class="p">,</span>
+    <span class="s2">"active_days"</span><span class="p">:</span> <span class="s2">"active days to date"</span><span class="p">,</span>
+    <span class="s2">"active_days_30d"</span><span class="p">:</span> <span class="s2">"active days in the last 30 days"</span><span class="p">,</span>
+    <span class="s2">"clicks_pre"</span><span class="p">:</span> <span class="s2">"VLE clicks before day 0"</span><span class="p">,</span>
+    <span class="s2">"assess_due"</span><span class="p">:</span> <span class="s2">"assessments due"</span><span class="p">,</span>
+    <span class="s2">"assess_submitted"</span><span class="p">:</span> <span class="s2">"due assessments submitted"</span><span class="p">,</span>
+    <span class="s2">"share_submitted"</span><span class="p">:</span> <span class="s2">"share of due assessments submitted"</span><span class="p">,</span>
+    <span class="s2">"mean_score"</span><span class="p">:</span> <span class="s2">"mean score of submitted assessments"</span><span class="p">,</span>
+    <span class="s2">"late_submissions"</span><span class="p">:</span> <span class="s2">"late submissions"</span><span class="p">,</span>
+<span class="p">}</span>
+<span class="n">LOG_FEATURES</span> <span class="o">=</span> <span class="p">(</span><span class="s2">"clicks_total"</span><span class="p">,</span> <span class="s2">"clicks_30d"</span><span class="p">,</span> <span class="s2">"clicks_pre"</span><span class="p">)</span>      <span class="c1"># stored as log1p(count)</span>
+<span class="n">VARIANTS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"full"</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s2">"delay7"</span><span class="p">:</span> <span class="mi">7</span><span class="p">,</span> <span class="s2">"delay14"</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> <span class="s2">"delay21"</span><span class="p">:</span> <span class="mi">21</span><span class="p">,</span> <span class="s2">"scorefree"</span><span class="p">:</span> <span class="s2">"drop"</span><span class="p">}</span>
+
+
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<span class="c1"># Raw tables and features (records dated &lt;= t only)</span>
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">_load_raw</span><span class="p">(</span><span class="n">path</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Raw tables; the UCI files code missing values as '?'."""</span>
+    <span class="n">z</span> <span class="o">=</span> <span class="n">zipfile</span><span class="o">.</span><span class="n">ZipFile</span><span class="p">(</span><span class="n">path</span><span class="p">)</span>
+    <span class="n">rd</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">name</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">z</span><span class="o">.</span><span class="n">open</span><span class="p">(</span><span class="n">name</span><span class="p">),</span> <span class="n">na_values</span><span class="o">=</span><span class="s2">"?"</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span>  <span class="c1"># noqa: E731</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">"info"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"studentInfo.csv"</span><span class="p">),</span> <span class="s2">"reg"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"studentRegistration.csv"</span><span class="p">),</span>
+            <span class="s2">"ass"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"assessments.csv"</span><span class="p">),</span> <span class="s2">"sa"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"studentAssessment.csv"</span><span class="p">),</span> <span class="s2">"courses"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"courses.csv"</span><span class="p">),</span>
+            <span class="s2">"vle"</span><span class="p">:</span> <span class="n">rd</span><span class="p">(</span><span class="s2">"studentVle.csv"</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="p">{</span><span class="s2">"code_module"</span><span class="p">:</span> <span class="s2">"category"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">:</span> <span class="s2">"category"</span><span class="p">,</span>
+                                               <span class="s2">"id_student"</span><span class="p">:</span> <span class="s2">"int32"</span><span class="p">,</span> <span class="s2">"id_site"</span><span class="p">:</span> <span class="s2">"int32"</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">:</span> <span class="s2">"int16"</span><span class="p">,</span>
+                                               <span class="s2">"sum_click"</span><span class="p">:</span> <span class="s2">"int32"</span><span class="p">})}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_registrations</span><span class="p">(</span><span class="n">raw</span><span class="p">:</span> <span class="nb">dict</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+    <span class="n">r</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"info"</span><span class="p">]</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">raw</span><span class="p">[</span><span class="s2">"reg"</span><span class="p">],</span> <span class="n">on</span><span class="o">=</span><span class="n">KEY</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">,</span> <span class="n">validate</span><span class="o">=</span><span class="s2">"one_to_one"</span><span class="p">)</span>
+    <span class="n">r</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">]</span> <span class="o">=</span> <span class="n">r</span><span class="p">[</span><span class="s2">"code_module"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"_"</span> <span class="o">+</span> <span class="n">r</span><span class="p">[</span><span class="s2">"code_presentation"</span><span class="p">]</span> <span class="o">+</span> <span class="s2">"_"</span> <span class="o">+</span> <span class="n">r</span><span class="p">[</span><span class="s2">"id_student"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">str</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="n">r</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">]</span><span class="o">.</span><span class="n">is_unique</span>
+    <span class="k">return</span> <span class="n">r</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_prepare_logs</span><span class="p">(</span><span class="n">regs</span><span class="p">,</span> <span class="n">vle</span><span class="p">,</span> <span class="n">sa</span><span class="p">,</span> <span class="n">ass</span><span class="p">):</span>
+    <span class="n">k</span> <span class="o">=</span> <span class="n">regs</span><span class="p">[</span><span class="n">KEY</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"rid"</span><span class="p">]]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">KEY</span><span class="p">[:</span><span class="mi">2</span><span class="p">]:</span>                                   <span class="c1"># same categories as the click log</span>
+        <span class="n">k</span><span class="p">[</span><span class="n">c</span><span class="p">]</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Categorical</span><span class="p">(</span><span class="n">k</span><span class="p">[</span><span class="n">c</span><span class="p">],</span> <span class="n">categories</span><span class="o">=</span><span class="n">vle</span><span class="p">[</span><span class="n">c</span><span class="p">]</span><span class="o">.</span><span class="n">cat</span><span class="o">.</span><span class="n">categories</span><span class="p">)</span>
+    <span class="n">k</span><span class="p">[</span><span class="s2">"id_student"</span><span class="p">]</span> <span class="o">=</span> <span class="n">k</span><span class="p">[</span><span class="s2">"id_student"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"int32"</span><span class="p">)</span>
+    <span class="n">k</span><span class="p">[</span><span class="s2">"ri"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">k</span><span class="p">))</span>
+    <span class="n">v</span> <span class="o">=</span> <span class="n">vle</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">k</span><span class="p">[</span><span class="n">KEY</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"ri"</span><span class="p">]],</span> <span class="n">on</span><span class="o">=</span><span class="n">KEY</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">)</span>
+    <span class="n">daily</span> <span class="o">=</span> <span class="n">v</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"ri"</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">],</span> <span class="n">sort</span><span class="o">=</span><span class="kc">False</span><span class="p">)[</span><span class="s2">"sum_click"</span><span class="p">]</span><span class="o">.</span><span class="n">sum</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+    <span class="n">daily</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">]</span> <span class="o">=</span> <span class="n">k</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()[</span><span class="n">daily</span><span class="p">[</span><span class="s2">"ri"</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()]</span>
+    <span class="n">due</span> <span class="o">=</span> <span class="n">ass</span><span class="o">.</span><span class="n">dropna</span><span class="p">(</span><span class="n">subset</span><span class="o">=</span><span class="p">[</span><span class="s2">"date"</span><span class="p">])[[</span><span class="s2">"id_assessment"</span><span class="p">,</span> <span class="s2">"code_module"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">]]</span>
+    <span class="n">due</span> <span class="o">=</span> <span class="n">due</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s2">"date"</span><span class="p">:</span> <span class="s2">"deadline"</span><span class="p">})</span>      <span class="c1"># exams without a date are held at the module end</span>
+    <span class="n">subm</span> <span class="o">=</span> <span class="n">sa</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">due</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="s2">"id_assessment"</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">)</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">regs</span><span class="p">[</span><span class="n">KEY</span> <span class="o">+</span> <span class="p">[</span><span class="s2">"rid"</span><span class="p">]],</span> <span class="n">on</span><span class="o">=</span><span class="n">KEY</span><span class="p">,</span> <span class="n">how</span><span class="o">=</span><span class="s2">"inner"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">daily</span><span class="p">[[</span><span class="s2">"rid"</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">,</span> <span class="s2">"sum_click"</span><span class="p">]],</span> <span class="n">subm</span><span class="p">[[</span><span class="s2">"rid"</span><span class="p">,</span> <span class="s2">"deadline"</span><span class="p">,</span> <span class="s2">"date_submitted"</span><span class="p">,</span> <span class="s2">"score"</span><span class="p">]],</span> <span class="n">due</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">oulad_features</span><span class="p">(</span><span class="n">logs</span><span class="p">,</span> <span class="n">regs</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">t</span><span class="p">:</span> <span class="nb">int</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""State table at decision time ``t`` (days) for every registration in ``regs``.</span>
+
+<span class="sd">    Every filter is of the form ``date &lt;= t``; nothing dated later is read.</span>
+<span class="sd">    """</span>
+    <span class="n">daily</span><span class="p">,</span> <span class="n">subm</span><span class="p">,</span> <span class="n">due</span> <span class="o">=</span> <span class="n">logs</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">(</span><span class="n">regs</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">],</span> <span class="n">name</span><span class="o">=</span><span class="s2">"id"</span><span class="p">)</span>
+    <span class="n">agg</span> <span class="o">=</span> <span class="k">lambda</span> <span class="n">frame</span><span class="p">,</span> <span class="n">col</span><span class="p">,</span> <span class="n">how</span><span class="p">:</span> <span class="n">frame</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"rid"</span><span class="p">)[</span><span class="n">col</span><span class="p">]</span><span class="o">.</span><span class="n">agg</span><span class="p">(</span><span class="n">how</span><span class="p">)</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>  <span class="c1"># noqa</span>
+    <span class="n">d</span> <span class="o">=</span> <span class="n">daily</span><span class="p">[</span><span class="n">daily</span><span class="p">[</span><span class="s2">"date"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">]</span>
+    <span class="n">recent</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="n">d</span><span class="p">[</span><span class="s2">"date"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">t</span> <span class="o">-</span> <span class="mi">30</span><span class="p">]</span>                      <span class="c1"># the 30 days (t-30, t]</span>
+    <span class="n">F</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"clicks_total"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">agg</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="s2">"sum_click"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">))</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"clicks_30d"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">agg</span><span class="p">(</span><span class="n">recent</span><span class="p">,</span> <span class="s2">"sum_click"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">))</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"active_days"</span><span class="p">]</span> <span class="o">=</span> <span class="n">agg</span><span class="p">(</span><span class="n">d</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">)</span>          <span class="c1"># one row per registration and day</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"active_days_30d"</span><span class="p">]</span> <span class="o">=</span> <span class="n">agg</span><span class="p">(</span><span class="n">recent</span><span class="p">,</span> <span class="s2">"date"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"clicks_pre"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">log1p</span><span class="p">(</span><span class="n">agg</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="n">d</span><span class="p">[</span><span class="s2">"date"</span><span class="p">]</span> <span class="o">&lt;</span> <span class="mi">0</span><span class="p">],</span> <span class="s2">"sum_click"</span><span class="p">,</span> <span class="s2">"sum"</span><span class="p">))</span>
+    <span class="n">n_due</span> <span class="o">=</span> <span class="n">due</span><span class="p">[</span><span class="n">due</span><span class="p">[</span><span class="s2">"deadline"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">]</span><span class="o">.</span><span class="n">groupby</span><span class="p">([</span><span class="s2">"code_module"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">])</span><span class="o">.</span><span class="n">size</span><span class="p">()</span>
+    <span class="n">mp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">MultiIndex</span><span class="o">.</span><span class="n">from_frame</span><span class="p">(</span><span class="n">regs</span><span class="p">[[</span><span class="s2">"code_module"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">]])</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"assess_due"</span><span class="p">]</span> <span class="o">=</span> <span class="n">n_due</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">mp</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">subm</span><span class="p">[(</span><span class="n">subm</span><span class="p">[</span><span class="s2">"deadline"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">subm</span><span class="p">[</span><span class="s2">"date_submitted"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">)]</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"assess_submitted"</span><span class="p">]</span> <span class="o">=</span> <span class="n">agg</span><span class="p">(</span><span class="n">s</span><span class="p">,</span> <span class="s2">"deadline"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"share_submitted"</span><span class="p">]</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">F</span><span class="p">[</span><span class="s2">"assess_due"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">,</span> <span class="n">F</span><span class="p">[</span><span class="s2">"assess_submitted"</span><span class="p">]</span> <span class="o">/</span> <span class="n">F</span><span class="p">[</span><span class="s2">"assess_due"</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"mean_score"</span><span class="p">]</span> <span class="o">=</span> <span class="n">s</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"rid"</span><span class="p">)[</span><span class="s2">"score"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">[</span><span class="s2">"late_submissions"</span><span class="p">]</span> <span class="o">=</span> <span class="n">agg</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="n">s</span><span class="p">[</span><span class="s2">"date_submitted"</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">s</span><span class="p">[</span><span class="s2">"deadline"</span><span class="p">]],</span> <span class="s2">"deadline"</span><span class="p">,</span> <span class="s2">"count"</span><span class="p">)</span>
+    <span class="k">assert</span> <span class="nb">list</span><span class="p">(</span><span class="n">F</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="o">==</span> <span class="nb">list</span><span class="p">(</span><span class="n">OULAD_FEATURES</span><span class="p">)</span> <span class="ow">and</span> <span class="ow">not</span> <span class="n">F</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span><span class="o">.</span><span class="n">any</span><span class="p">()</span><span class="o">.</span><span class="n">any</span><span class="p">()</span>
+    <span class="k">return</span> <span class="n">F</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_mean_score_delayed</span><span class="p">(</span><span class="n">logs</span><span class="p">,</span> <span class="n">regs</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">delay</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Mean score counted only ``delay`` days after submission (marking dates are not in OULAD)."""</span>
+    <span class="n">_</span><span class="p">,</span> <span class="n">subm</span><span class="p">,</span> <span class="n">_</span> <span class="o">=</span> <span class="n">logs</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">(</span><span class="n">regs</span><span class="p">[</span><span class="s2">"rid"</span><span class="p">],</span> <span class="n">name</span><span class="o">=</span><span class="s2">"id"</span><span class="p">)</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">subm</span><span class="p">[(</span><span class="n">subm</span><span class="p">[</span><span class="s2">"deadline"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">subm</span><span class="p">[</span><span class="s2">"date_submitted"</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">subm</span><span class="p">[</span><span class="s2">"date_submitted"</span><span class="p">]</span> <span class="o">+</span> <span class="n">delay</span> <span class="o">&lt;=</span> <span class="n">t</span><span class="p">)]</span>
+    <span class="k">return</span> <span class="n">s</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"rid"</span><span class="p">)[</span><span class="s2">"score"</span><span class="p">]</span><span class="o">.</span><span class="n">mean</span><span class="p">()</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span><span class="o">.</span><span class="n">fillna</span><span class="p">(</span><span class="mf">0.0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_build</span><span class="p">(</span><span class="n">zpath</span><span class="p">:</span> <span class="n">Path</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+    <span class="n">raw</span> <span class="o">=</span> <span class="n">_load_raw</span><span class="p">(</span><span class="n">zpath</span><span class="p">)</span>
+    <span class="n">regs_all</span> <span class="o">=</span> <span class="n">_registrations</span><span class="p">(</span><span class="n">raw</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">regs_all</span><span class="p">)</span> <span class="o">!=</span> <span class="mi">32593</span> <span class="ow">or</span> <span class="nb">len</span><span class="p">(</span><span class="n">raw</span><span class="p">[</span><span class="s2">"vle"</span><span class="p">])</span> <span class="o">!=</span> <span class="mi">10655280</span><span class="p">:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"unexpected OULAD tables (registrations or VLE records)"</span><span class="p">)</span>
+    <span class="n">u</span> <span class="o">=</span> <span class="n">regs_all</span><span class="p">[</span><span class="s2">"date_unregistration"</span><span class="p">]</span>
+    <span class="n">regs</span> <span class="o">=</span> <span class="n">regs_all</span><span class="p">[</span><span class="o">~</span><span class="p">(</span><span class="n">u</span> <span class="o">&lt;=</span> <span class="mi">0</span><span class="p">)]</span><span class="o">.</span><span class="n">reset_index</span><span class="p">(</span><span class="n">drop</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">logs</span> <span class="o">=</span> <span class="n">_prepare_logs</span><span class="p">(</span><span class="n">regs</span><span class="p">,</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"vle"</span><span class="p">],</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"sa"</span><span class="p">],</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"ass"</span><span class="p">])</span>
+    <span class="n">F_full</span> <span class="o">=</span> <span class="p">[</span><span class="n">oulad_features</span><span class="p">(</span><span class="n">logs</span><span class="p">,</span> <span class="n">regs</span><span class="p">,</span> <span class="n">t</span><span class="p">)</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="n">OULAD_TIMES</span><span class="p">]</span>
+    <span class="n">feats</span> <span class="o">=</span> <span class="p">{}</span>
+    <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">spec</span> <span class="ow">in</span> <span class="n">VARIANTS</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+        <span class="k">if</span> <span class="n">spec</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="n">F</span> <span class="o">=</span> <span class="n">F_full</span>
+        <span class="k">elif</span> <span class="n">spec</span> <span class="o">==</span> <span class="s2">"drop"</span><span class="p">:</span>
+            <span class="n">F</span> <span class="o">=</span> <span class="p">[</span><span class="n">f</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="s2">"mean_score"</span><span class="p">])</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="n">F_full</span><span class="p">]</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="n">F</span> <span class="o">=</span> <span class="p">[]</span>
+            <span class="k">for</span> <span class="n">f</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">F_full</span><span class="p">,</span> <span class="n">OULAD_TIMES</span><span class="p">):</span>
+                <span class="n">g</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
+                <span class="n">g</span><span class="p">[</span><span class="s2">"mean_score"</span><span class="p">]</span> <span class="o">=</span> <span class="n">_mean_score_delayed</span><span class="p">(</span><span class="n">logs</span><span class="p">,</span> <span class="n">regs</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="n">spec</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()</span>
+                <span class="n">F</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">g</span><span class="p">)</span>
+        <span class="n">feats</span><span class="p">[</span><span class="n">name</span><span class="p">]</span> <span class="o">=</span> <span class="n">F</span>
+    <span class="n">courses</span> <span class="o">=</span> <span class="n">raw</span><span class="p">[</span><span class="s2">"courses"</span><span class="p">]</span>
+    <span class="n">meta</span> <span class="o">=</span> <span class="n">regs</span><span class="o">.</span><span class="n">merge</span><span class="p">(</span><span class="n">courses</span><span class="p">,</span> <span class="n">on</span><span class="o">=</span><span class="p">[</span><span class="s2">"code_module"</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">],</span> <span class="n">how</span><span class="o">=</span><span class="s2">"left"</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"rid"</span><span class="p">)</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">"feats"</span><span class="p">:</span> <span class="n">feats</span><span class="p">,</span> <span class="s2">"meta"</span><span class="p">:</span> <span class="n">meta</span><span class="p">}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_cached</span><span class="p">(</span><span class="n">zpath</span><span class="p">:</span> <span class="n">Path</span><span class="p">,</span> <span class="n">home</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+    <span class="n">cache</span> <span class="o">=</span> <span class="n">data_home</span><span class="p">(</span><span class="n">home</span><span class="p">)</span> <span class="o">/</span> <span class="s2">"oulad_tcdtree_cache.pkl"</span>
+    <span class="k">if</span> <span class="n">cache</span><span class="o">.</span><span class="n">exists</span><span class="p">():</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_pickle</span><span class="p">(</span><span class="n">cache</span><span class="p">)</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">_build</span><span class="p">(</span><span class="n">zpath</span><span class="p">)</span>
+    <span class="n">pd</span><span class="o">.</span><span class="n">to_pickle</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">cache</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">c</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_targets</span><span class="p">(</span><span class="n">meta</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">]:</span>
+    <span class="n">fr</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"final_result"</span><span class="p">]</span>
+    <span class="k">return</span> <span class="p">{</span><span class="s2">"withdrawn_or_fail"</span><span class="p">:</span> <span class="n">fr</span><span class="o">.</span><span class="n">isin</span><span class="p">([</span><span class="s2">"Withdrawn"</span><span class="p">,</span> <span class="s2">"Fail"</span><span class="p">])</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">),</span>
+            <span class="s2">"withdrawn"</span><span class="p">:</span> <span class="p">(</span><span class="n">fr</span> <span class="o">==</span> <span class="s2">"Withdrawn"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">),</span>
+            <span class="s2">"fail"</span><span class="p">:</span> <span class="p">(</span><span class="n">fr</span> <span class="o">==</span> <span class="s2">"Fail"</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">)}</span>
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_event_time</span><span class="p">(</span><span class="n">meta</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Unregistration day for a dated withdrawal; module end for fail and undated withdrawal."""</span>
+    <span class="n">u</span><span class="p">,</span> <span class="n">L</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"date_unregistration"</span><span class="p">],</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"module_presentation_length"</span><span class="p">]</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+    <span class="n">wd</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"final_result"</span><span class="p">]</span> <span class="o">==</span> <span class="s2">"Withdrawn"</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">where</span><span class="p">(</span><span class="n">wd</span> <span class="o">&amp;</span> <span class="n">u</span><span class="o">.</span><span class="n">notna</span><span class="p">(),</span> <span class="n">u</span><span class="p">,</span> <span class="n">L</span><span class="p">),</span> <span class="n">index</span><span class="o">=</span><span class="n">meta</span><span class="o">.</span><span class="n">index</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">float</span><span class="p">)</span>
+
+
+<div class="viewcode-block" id="load_oulad">
+<a class="viewcode-back" href="../../../api/generated/tcdtree.datasets.load_oulad.html#tcdtree.datasets.load_oulad">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">load_oulad</span><span class="p">(</span><span class="n">variant</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"full"</span><span class="p">,</span> <span class="n">endpoint</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"withdrawn_or_fail"</span><span class="p">,</span> <span class="n">path</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span>
+               <span class="n">home</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">train_presentations</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">TRAIN_PRESENTATIONS</span><span class="p">,</span>
+               <span class="n">test_presentations</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="n">TEST_PRESENTATIONS</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">StagedData</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""OULAD as :class:`~tcdtree.StagedData`.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    variant : {"full", "scorefree", "delay7", "delay14", "delay21"}</span>
+<span class="sd">        Information-availability variant of the state tables: all ten variables,</span>
+<span class="sd">        without the mean score, or with scores counted 7, 14 or 21 days after</span>
+<span class="sd">        submission.</span>
+<span class="sd">    endpoint : {"withdrawn_or_fail", "withdrawn", "fail"}</span>
+<span class="sd">        Warning target.</span>
+<span class="sd">    path : str, optional</span>
+<span class="sd">        Local copy of the UCI archive; by default it is downloaded once.</span>
+<span class="sd">    home : str, optional</span>
+<span class="sd">        Data folder (default :func:`~tcdtree.datasets.data_home`).</span>
+
+<span class="sd">    The temporal hold-out of the paper (training presentations 2013B, 2013J and</span>
+<span class="sd">    2014B; hold-out 2014J) is returned in ``extras["train_ids"]`` and</span>
+<span class="sd">    ``extras["test_ids"]``, the retrospective table computed from the raw logs in</span>
+<span class="sd">    ``extras["wide"]``, the hazard targets (withdrawal in each period) in</span>
+<span class="sd">    ``y_stage`` and the student of each registration in ``groups``.</span>
+<span class="sd">    """</span>
+    <span class="n">zpath</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">path</span><span class="p">)</span> <span class="k">if</span> <span class="n">path</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">fetch</span><span class="p">(</span><span class="n">OULAD_URL</span><span class="p">,</span> <span class="s2">"oulad_uci349.zip"</span><span class="p">,</span> <span class="n">OULAD_SHA256</span><span class="p">,</span> <span class="n">home</span><span class="p">)</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">_cached</span><span class="p">(</span><span class="n">zpath</span><span class="p">,</span> <span class="n">home</span><span class="p">)</span>
+    <span class="k">if</span> <span class="n">variant</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">c</span><span class="p">[</span><span class="s2">"feats"</span><span class="p">]:</span>
+        <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="sa">f</span><span class="s2">"variant must be one of </span><span class="si">{</span><span class="nb">sorted</span><span class="p">(</span><span class="n">c</span><span class="p">[</span><span class="s1">'feats'</span><span class="p">])</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+    <span class="n">F</span><span class="p">,</span> <span class="n">meta</span> <span class="o">=</span> <span class="n">c</span><span class="p">[</span><span class="s2">"feats"</span><span class="p">][</span><span class="n">variant</span><span class="p">],</span> <span class="n">c</span><span class="p">[</span><span class="s2">"meta"</span><span class="p">]</span>
+    <span class="n">regs</span> <span class="o">=</span> <span class="n">meta</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
+    <span class="n">u</span> <span class="o">=</span> <span class="n">regs</span><span class="p">[</span><span class="s2">"date_unregistration"</span><span class="p">]</span>
+    <span class="n">X</span> <span class="o">=</span> <span class="p">[</span><span class="n">F</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">(</span><span class="n">regs</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">u</span><span class="o">.</span><span class="n">isna</span><span class="p">()</span> <span class="o">|</span> <span class="p">(</span><span class="n">u</span> <span class="o">&gt;</span> <span class="n">t</span><span class="p">),</span> <span class="s2">"rid"</span><span class="p">],</span> <span class="n">name</span><span class="o">=</span><span class="s2">"id"</span><span class="p">)]</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">OULAD_TIMES</span><span class="p">)]</span>
+    <span class="n">ids1</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span>
+    <span class="n">W</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">F</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">]</span><span class="o">.</span><span class="n">add_suffix</span><span class="p">(</span><span class="sa">f</span><span class="s2">"@t</span><span class="si">{</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">OULAD_TIMES</span><span class="p">))],</span> <span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+    <span class="n">pres</span> <span class="o">=</span> <span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">,</span> <span class="s2">"code_presentation"</span><span class="p">]</span>
+    <span class="n">train_ids</span> <span class="o">=</span> <span class="n">ids1</span><span class="p">[</span><span class="n">pres</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">train_presentations</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()]</span>
+    <span class="n">test_ids</span> <span class="o">=</span> <span class="n">ids1</span><span class="p">[</span><span class="n">pres</span><span class="o">.</span><span class="n">isin</span><span class="p">(</span><span class="n">test_presentations</span><span class="p">)</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">()]</span>
+    <span class="n">y</span> <span class="o">=</span> <span class="n">_targets</span><span class="p">(</span><span class="n">meta</span><span class="p">)[</span><span class="n">endpoint</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">]</span>
+    <span class="n">unreg</span> <span class="o">=</span> <span class="n">meta</span><span class="p">[</span><span class="s2">"date_unregistration"</span><span class="p">]</span>
+    <span class="n">y_stage</span> <span class="o">=</span> <span class="p">[]</span>
+    <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">OULAD_TIMES</span><span class="p">):</span>
+        <span class="n">hi</span> <span class="o">=</span> <span class="n">OULAD_TIMES</span><span class="p">[</span><span class="n">k</span> <span class="o">+</span> <span class="mi">1</span><span class="p">]</span> <span class="k">if</span> <span class="n">k</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">OULAD_TIMES</span><span class="p">)</span> <span class="k">else</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span>
+        <span class="n">uk</span> <span class="o">=</span> <span class="n">unreg</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">X</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">index</span><span class="p">]</span>
+        <span class="n">y_stage</span><span class="o">.</span><span class="n">append</span><span class="p">(((</span><span class="n">uk</span> <span class="o">&gt;</span> <span class="n">t</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">uk</span> <span class="o">&lt;=</span> <span class="n">hi</span><span class="p">))</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">int</span><span class="p">))</span>
+    <span class="n">et</span> <span class="o">=</span> <span class="n">_event_time</span><span class="p">(</span><span class="n">meta</span><span class="p">)</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">]</span>
+    <span class="k">return</span> <span class="n">StagedData</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">y</span><span class="p">,</span> <span class="n">y_stage</span><span class="o">=</span><span class="n">y_stage</span><span class="p">,</span> <span class="n">times</span><span class="o">=</span><span class="nb">list</span><span class="p">(</span><span class="n">OULAD_TIMES</span><span class="p">),</span> <span class="n">event_time</span><span class="o">=</span><span class="n">et</span><span class="p">[</span><span class="n">y</span> <span class="o">==</span> <span class="mi">1</span><span class="p">],</span>
+                      <span class="n">groups</span><span class="o">=</span><span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">,</span> <span class="s2">"id_student"</span><span class="p">],</span> <span class="n">names</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">OULAD_FEATURES</span><span class="p">),</span> <span class="n">meta</span><span class="o">=</span><span class="n">meta</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids1</span><span class="p">],</span>
+                      <span class="n">name</span><span class="o">=</span><span class="s2">"OULAD"</span><span class="p">,</span>
+                      <span class="n">description</span><span class="o">=</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">ids1</span><span class="p">)</span><span class="si">}</span><span class="s2"> registrations at risk at day 30; endpoint </span><span class="si">{</span><span class="n">endpoint</span><span class="si">}</span><span class="s2">; "</span>
+                                  <span class="sa">f</span><span class="s2">"variant </span><span class="si">{</span><span class="n">variant</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span>
+                      <span class="n">extras</span><span class="o">=</span><span class="p">{</span><span class="s2">"wide"</span><span class="p">:</span> <span class="n">W</span><span class="p">,</span> <span class="s2">"train_ids"</span><span class="p">:</span> <span class="n">train_ids</span><span class="p">,</span> <span class="s2">"test_ids"</span><span class="p">:</span> <span class="n">test_ids</span><span class="p">,</span> <span class="s2">"archive"</span><span class="p">:</span> <span class="nb">str</span><span class="p">(</span><span class="n">zpath</span><span class="p">)})</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, László Gadár, János Abonyi.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

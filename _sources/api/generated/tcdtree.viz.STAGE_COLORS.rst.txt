@@ -1,0 +1,6 @@
+﻿tcdtree.viz.STAGE\_COLORS
+=========================
+
+.. currentmodule:: tcdtree.viz
+
+.. autodata:: STAGE_COLORS

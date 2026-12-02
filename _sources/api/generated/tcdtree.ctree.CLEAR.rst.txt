@@ -1,0 +1,6 @@
+﻿tcdtree.ctree.CLEAR
+===================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autodata:: CLEAR

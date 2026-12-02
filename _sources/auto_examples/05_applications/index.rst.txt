@@ -1,0 +1,48 @@
+
+
+.. _sphx_glr_auto_examples_05_applications:
+
+Applications
+------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Open University Learning Analytics Dataset records 32,593 registrations in seven distance-learning modules. Decisions are taken 30, 60, 120 and 180 days after the start; a registration is at risk while the student has not unregistered; the event is a final result of withdrawn or fail. The archive (47 MB) is downloaded once from the UCI Machine Learning Repository and checked against the SHA-256 of the archive used in the paper.">
+
+.. only:: html
+
+  .. image:: /auto_examples/05_applications/images/thumb/sphx_glr_oulad_early_warning_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/05_applications/oulad_early_warning`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Early warning in online learning (OULAD)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/05_applications/oulad_early_warning
+

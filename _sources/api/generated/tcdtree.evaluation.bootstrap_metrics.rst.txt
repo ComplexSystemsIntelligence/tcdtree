@@ -1,0 +1,12 @@
+﻿tcdtree.evaluation.bootstrap\_metrics
+=====================================
+
+.. currentmodule:: tcdtree.evaluation
+
+.. autofunction:: bootstrap_metrics
+
+.. include:: tcdtree.evaluation.bootstrap_metrics.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

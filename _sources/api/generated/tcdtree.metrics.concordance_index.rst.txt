@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.concordance\_index
+==================================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: concordance_index
+
+.. include:: tcdtree.metrics.concordance_index.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

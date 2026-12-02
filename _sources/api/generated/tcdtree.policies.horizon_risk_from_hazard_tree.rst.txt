@@ -1,0 +1,12 @@
+﻿tcdtree.policies.horizon\_risk\_from\_hazard\_tree
+==================================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: horizon_risk_from_hazard_tree
+
+.. include:: tcdtree.policies.horizon_risk_from_hazard_tree.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

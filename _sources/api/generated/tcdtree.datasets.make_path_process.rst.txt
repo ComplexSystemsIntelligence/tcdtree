@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.make\_path\_process
+====================================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: make_path_process
+
+.. include:: tcdtree.datasets.make_path_process.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

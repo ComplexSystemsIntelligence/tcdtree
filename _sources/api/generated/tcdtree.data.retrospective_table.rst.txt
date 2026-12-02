@@ -1,0 +1,12 @@
+﻿tcdtree.data.retrospective\_table
+=================================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: retrospective_table
+
+.. include:: tcdtree.data.retrospective_table.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

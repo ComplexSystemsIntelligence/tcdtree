@@ -1,0 +1,6 @@
+﻿tcdtree.ctree.DEFER
+===================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autodata:: DEFER

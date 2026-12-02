@@ -1,0 +1,6 @@
+﻿tcdtree.policies.POLICY\_LABELS
+===============================
+
+.. currentmodule:: tcdtree.policies
+
+.. autodata:: POLICY_LABELS

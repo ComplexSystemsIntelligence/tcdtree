@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_02_protocol:
+
+Timing-aware evaluation
+-----------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A tree fitted to the retrospective table — every variable at every decision time — can only be assembled after the last decision time. For objects that left early, the table holds entries that stand in for observations never made, and these entries encode the departure. Evaluated at the end of the window such a tree looks excellent; applied online it flags few events while they can still be acted on.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_protocol/images/thumb/sphx_glr_plot_01_retrospective_trap_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_protocol/plot_01_retrospective_trap`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Accurate at the end of the window, late in practice</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A fixed threshold gives every policy a different share of flagged objects. A fair comparison fixes the workload: for each target, the threshold of each policy is chosen by cross-validation on the training objects only (the TCDT and the filtered cascade are refitted for every threshold, because their later trees depend on it).">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_protocol/images/thumb/sphx_glr_plot_02_matched_workload_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_protocol/plot_02_matched_workload`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Comparing policies at the same alarm workload</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/02_protocol/plot_01_retrospective_trap
+   /auto_examples/02_protocol/plot_02_matched_workload
+

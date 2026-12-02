@@ -1,0 +1,12 @@
+﻿tcdtree.tikz.layout
+===================
+
+.. currentmodule:: tcdtree.tikz
+
+.. autofunction:: layout
+
+.. include:: tcdtree.tikz.layout.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

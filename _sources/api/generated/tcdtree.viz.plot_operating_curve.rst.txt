@@ -1,0 +1,12 @@
+﻿tcdtree.viz.plot\_operating\_curve
+==================================
+
+.. currentmodule:: tcdtree.viz
+
+.. autofunction:: plot_operating_curve
+
+.. include:: tcdtree.viz.plot_operating_curve.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

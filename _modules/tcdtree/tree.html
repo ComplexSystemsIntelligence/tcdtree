@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tcdtree.tree &#8212; tcdtree</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=1accd86b" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+
+    <script src="../../_static/documentation_options.js?v=f2a433a1"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/tcdtree/tree';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">tcdtree</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Concepts
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../protocol.html">
+    Evaluation protocol
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../dashboard.html">
+    Dashboard
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../applications.html">
+    Illustrative applications
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing and acknowledgments
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../changelog.html">
+    Changelog
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/tcdtree" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">tcdtree.tree</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for tcdtree.tree</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""The temporally consistent decision tree (TCDT) and the single trees of the cascades."""</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">__future__</span><span class="w"> </span><span class="kn">import</span> <span class="n">annotations</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">json</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">typing</span><span class="w"> </span><span class="kn">import</span> <span class="n">Dict</span><span class="p">,</span> <span class="n">List</span><span class="p">,</span> <span class="n">Optional</span><span class="p">,</span> <span class="n">Sequence</span><span class="p">,</span> <span class="n">Union</span>
+
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+
+<span class="kn">from</span><span class="w"> </span><span class="nn">.ctree</span><span class="w"> </span><span class="kn">import</span> <span class="n">CLEAR</span><span class="p">,</span> <span class="n">DEFER</span><span class="p">,</span> <span class="n">FLAG</span><span class="p">,</span> <span class="n">Node</span><span class="p">,</span> <span class="n">Params</span><span class="p">,</span> <span class="n">_Counter</span><span class="p">,</span> <span class="n">assign</span><span class="p">,</span> <span class="n">grow</span><span class="p">,</span> <span class="n">leaves</span><span class="p">,</span> <span class="n">route</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.data</span><span class="w"> </span><span class="kn">import</span> <span class="n">StagedData</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">.structure</span><span class="w"> </span><span class="kn">import</span> <span class="n">questions_to_leaf</span><span class="p">,</span> <span class="n">relevant_splits</span><span class="p">,</span> <span class="n">tci</span>
+
+<span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">"TCDT"</span><span class="p">,</span> <span class="s2">"SingleTree"</span><span class="p">,</span> <span class="s2">"cascade_predict"</span><span class="p">,</span> <span class="s2">"tree_to_dict"</span><span class="p">,</span> <span class="s2">"node_to_dict"</span><span class="p">,</span> <span class="s2">"node_from_dict"</span><span class="p">]</span>
+
+<span class="n">_ACTION_TEXT</span> <span class="o">=</span> <span class="p">{</span><span class="n">FLAG</span><span class="p">:</span> <span class="s2">"alarm"</span><span class="p">,</span> <span class="n">DEFER</span><span class="p">:</span> <span class="s2">"defer"</span><span class="p">,</span> <span class="n">CLEAR</span><span class="p">:</span> <span class="s2">"no alarm"</span><span class="p">}</span>
+
+
+<div class="viewcode-block" id="TCDT">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">TCDT</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Temporally consistent decision tree.</span>
+
+<span class="sd">    A single binary tree organised in stages, one per decision time.  The splits</span>
+<span class="sd">    of stage ``k`` test only variables known at ``t_k``; the subtree of a stage is</span>
+<span class="sd">    grown on the objects that earlier stages left undecided and that are still</span>
+<span class="sd">    at risk; every cell raises the alarm (FLAG), defers the decision to the next</span>
+<span class="sd">    decision time (DEFER) or, at the last decision time, clears the object</span>
+<span class="sd">    (CLEAR).  Within a stage the tree is grown by conditional inference.</span>
+
+<span class="sd">    Parameters</span>
+<span class="sd">    ----------</span>
+<span class="sd">    params : Params or dict, optional</span>
+<span class="sd">        Growth and warning parameters; keyword arguments override single fields</span>
+<span class="sd">        (``alpha``, ``minsplit``, ``minbucket``, ``maxdepth``, ``tau``,</span>
+<span class="sd">        ``bonferroni``).</span>
+<span class="sd">    mode : {"warning", "hazard"}</span>
+<span class="sd">        ``"warning"``: one target per object (event within the horizon); FLAG</span>
+<span class="sd">        cells are final and DEFER cells are refined at the next decision time on</span>
+<span class="sd">        the objects still at risk.  ``"hazard"``: one target per object and stage</span>
+<span class="sd">        (event in the period that follows ``t_k``); no cell is final, so the</span>
+<span class="sd">        stages form a nested partition of the successive risk sets and the cell</span>
+<span class="sd">        values are discrete-time (Kaplan-Meier) hazards.</span>
+
+<span class="sd">    Examples</span>
+<span class="sd">    --------</span>
+<span class="sd">    &gt;&gt;&gt; import tcdtree as tc</span>
+<span class="sd">    &gt;&gt;&gt; data = tc.datasets.make_key_task_process(n=500, seed=1)</span>
+<span class="sd">    &gt;&gt;&gt; model = tc.TCDT(maxdepth=1).fit(data)</span>
+<span class="sd">    &gt;&gt;&gt; model.summary()["tci"]</span>
+<span class="sd">    1.0</span>
+<span class="sd">    """</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Union</span><span class="p">[</span><span class="n">Params</span><span class="p">,</span> <span class="nb">dict</span><span class="p">,</span> <span class="kc">None</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">mode</span><span class="p">:</span> <span class="nb">str</span> <span class="o">=</span> <span class="s2">"warning"</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">par</span> <span class="o">=</span> <span class="n">Params</span><span class="o">.</span><span class="n">from_any</span><span class="p">(</span><span class="n">params</span><span class="p">,</span> <span class="o">**</span><span class="n">kwargs</span><span class="p">)</span>
+        <span class="k">if</span> <span class="n">mode</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"warning"</span><span class="p">,</span> <span class="s2">"hazard"</span><span class="p">):</span>
+            <span class="k">raise</span> <span class="ne">ValueError</span><span class="p">(</span><span class="s2">"mode must be 'warning' or 'hazard'"</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">=</span> <span class="n">mode</span>
+
+    <span class="nd">@property</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">params</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Params</span><span class="p">:</span>
+        <span class="k">return</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__repr__</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span>
+        <span class="n">state</span> <span class="o">=</span> <span class="s2">"unfitted"</span> <span class="k">if</span> <span class="ow">not</span> <span class="nb">hasattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"root"</span><span class="p">)</span> <span class="k">else</span> <span class="sa">f</span><span class="s2">"fitted, K=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">K</span><span class="si">}</span><span class="s2">, splits=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">summary</span><span class="p">()[</span><span class="s1">'splits'</span><span class="p">]</span><span class="si">}</span><span class="s2">"</span>
+        <span class="k">return</span> <span class="p">(</span><span class="sa">f</span><span class="s2">"TCDT(mode=</span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">mode</span><span class="si">!r}</span><span class="s2">, alpha=</span><span class="si">{</span><span class="n">p</span><span class="o">.</span><span class="n">alpha</span><span class="si">}</span><span class="s2">, minsplit=</span><span class="si">{</span><span class="n">p</span><span class="o">.</span><span class="n">minsplit</span><span class="si">}</span><span class="s2">, minbucket=</span><span class="si">{</span><span class="n">p</span><span class="o">.</span><span class="n">minbucket</span><span class="si">}</span><span class="s2">, "</span>
+                <span class="sa">f</span><span class="s2">"maxdepth=</span><span class="si">{</span><span class="n">p</span><span class="o">.</span><span class="n">maxdepth</span><span class="si">}</span><span class="s2">, tau=</span><span class="si">{</span><span class="n">p</span><span class="o">.</span><span class="n">tau</span><span class="si">}</span><span class="s2">; </span><span class="si">{</span><span class="n">state</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+
+    <span class="c1"># -- fitting ------------------------------------------------------------</span>
+<div class="viewcode-block" id="TCDT.fit">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.fit">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">:</span> <span class="n">Union</span><span class="p">[</span><span class="n">StagedData</span><span class="p">,</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]],</span> <span class="n">y</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span>
+            <span class="n">time</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Sequence</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">interval_length</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Sequence</span><span class="p">[</span><span class="nb">float</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Fit the staged tree.</span>
+
+<span class="sd">        Parameters</span>
+<span class="sd">        ----------</span>
+<span class="sd">        X : StagedData or list of DataFrame</span>
+<span class="sd">            ``X[k-1]``: state vectors known at ``t_k``, one row per object at risk at</span>
+<span class="sd">            ``t_k`` (index = object id).  With a :class:`StagedData` the targets are</span>
+<span class="sd">            taken from it when ``y`` is not given.</span>
+<span class="sd">        y : Series or list of Series</span>
+<span class="sd">            Warning mode: the target of every object (objects without a resolved</span>
+<span class="sd">            target must not appear in ``X``).  Hazard mode: one Series per stage,</span>
+<span class="sd">            indexed like ``X[k-1]``.</span>
+<span class="sd">        time : list of Series, optional</span>
+<span class="sd">            Hazard mode with censoring inside the periods: time from ``t_k`` to the</span>
+<span class="sd">            event or to censoring, or the period length if the object is still</span>
+<span class="sd">            present at ``t_{k+1}``.  An object censored inside period ``k`` belongs</span>
+<span class="sd">            to ``X[k-1]`` but not to ``X[k]``.</span>
+<span class="sd">        interval_length : list of float, optional</span>
+<span class="sd">            Period lengths (required with ``time``).</span>
+<span class="sd">        """</span>
+        <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">StagedData</span><span class="p">):</span>
+            <span class="n">data</span> <span class="o">=</span> <span class="n">X</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"warning"</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">y</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="n">data</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">resolved_data</span><span class="p">()</span>
+                    <span class="n">y</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">y</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">y</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="n">y</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">y_stage</span> <span class="k">if</span> <span class="n">data</span><span class="o">.</span><span class="n">y_stage</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">data</span><span class="o">.</span><span class="n">stage_events</span><span class="p">()</span>
+                <span class="k">if</span> <span class="n">time</span> <span class="ow">is</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">data</span><span class="o">.</span><span class="n">time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">data</span><span class="o">.</span><span class="n">y_stage</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="n">time</span><span class="p">,</span> <span class="n">interval_length</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">time</span><span class="p">,</span> <span class="n">data</span><span class="o">.</span><span class="n">interval_length</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">names_</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">names</span><span class="p">)</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">times_</span> <span class="o">=</span> <span class="kc">None</span> <span class="k">if</span> <span class="n">data</span><span class="o">.</span><span class="n">times</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">list</span><span class="p">(</span><span class="n">data</span><span class="o">.</span><span class="n">times</span><span class="p">)</span>
+            <span class="n">X</span> <span class="o">=</span> <span class="n">data</span><span class="o">.</span><span class="n">X</span>
+        <span class="k">else</span><span class="p">:</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">names_</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"names_"</span><span class="p">,</span> <span class="p">{})</span>
+            <span class="bp">self</span><span class="o">.</span><span class="n">times_</span> <span class="o">=</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"times_"</span><span class="p">,</span> <span class="kc">None</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">K</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">features_</span> <span class="o">=</span> <span class="p">[</span><span class="nb">list</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">columns</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_counter</span> <span class="o">=</span> <span class="n">_Counter</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_y</span> <span class="o">=</span> <span class="n">y</span>
+        <span class="k">if</span> <span class="n">time</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"hazard"</span><span class="p">,</span> <span class="s2">"event times are used in hazard mode only"</span>
+            <span class="k">assert</span> <span class="n">interval_length</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="nb">len</span><span class="p">(</span><span class="n">interval_length</span><span class="p">)</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">_time</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_delta</span> <span class="o">=</span> <span class="n">time</span><span class="p">,</span> <span class="n">interval_length</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_fit_stage</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+        <span class="k">return</span> <span class="bp">self</span></div>
+
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_target</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ids</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">np</span><span class="o">.</span><span class="n">ndarray</span><span class="p">:</span>
+        <span class="n">y</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_y</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"warning"</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_y</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">y</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="nb">int</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_times</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ids</span><span class="p">):</span>
+        <span class="k">return</span> <span class="kc">None</span> <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">_time</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="bp">self</span><span class="o">.</span><span class="n">_time</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">_fit_stage</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">ids</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Node</span><span class="p">:</span>
+        <span class="n">Xk</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">ids</span><span class="p">]</span>
+        <span class="n">yk</span><span class="p">,</span> <span class="n">tk</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_target</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">ids</span><span class="p">),</span> <span class="bp">self</span><span class="o">.</span><span class="n">_times</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">ids</span><span class="p">)</span>
+        <span class="n">root</span> <span class="o">=</span> <span class="n">grow</span><span class="p">(</span><span class="n">Xk</span><span class="p">,</span> <span class="n">yk</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">_counter</span><span class="p">,</span> <span class="n">time</span><span class="o">=</span><span class="n">tk</span><span class="p">)</span>
+        <span class="n">members</span> <span class="o">=</span> <span class="n">assign</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">Xk</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">leaf</span> <span class="ow">in</span> <span class="n">leaves</span><span class="p">(</span><span class="n">root</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">tk</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">pos</span> <span class="o">=</span> <span class="n">members</span><span class="p">[</span><span class="n">leaf</span><span class="o">.</span><span class="n">id</span><span class="p">]</span>
+                <span class="n">leaf</span><span class="o">.</span><span class="n">n_cens</span> <span class="o">=</span> <span class="nb">int</span><span class="p">(((</span><span class="n">yk</span><span class="p">[</span><span class="n">pos</span><span class="p">]</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">tk</span><span class="p">[</span><span class="n">pos</span><span class="p">]</span> <span class="o">&lt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">_delta</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]))</span><span class="o">.</span><span class="n">sum</span><span class="p">())</span>
+            <span class="n">last</span> <span class="o">=</span> <span class="n">k</span> <span class="o">==</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span>
+            <span class="k">if</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"warning"</span> <span class="ow">and</span> <span class="n">leaf</span><span class="o">.</span><span class="n">risk</span> <span class="o">&gt;=</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span><span class="o">.</span><span class="n">tau</span><span class="p">:</span>
+                <span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">=</span> <span class="n">FLAG</span>
+            <span class="k">elif</span> <span class="n">last</span><span class="p">:</span>
+                <span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">=</span> <span class="n">CLEAR</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">=</span> <span class="n">DEFER</span>
+                <span class="n">nxt</span> <span class="o">=</span> <span class="n">Xk</span><span class="o">.</span><span class="n">index</span><span class="p">[</span><span class="n">members</span><span class="p">[</span><span class="n">leaf</span><span class="o">.</span><span class="n">id</span><span class="p">]]</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+                <span class="n">leaf</span><span class="o">.</span><span class="n">n_next</span> <span class="o">=</span> <span class="nb">len</span><span class="p">(</span><span class="n">nxt</span><span class="p">)</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">nxt</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="n">leaf</span><span class="o">.</span><span class="n">cont</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_fit_stage</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">k</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">nxt</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">root</span>
+
+    <span class="c1"># -- prediction ---------------------------------------------------------</span>
+    <span class="nd">@staticmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">_tables</span><span class="p">(</span><span class="n">X</span><span class="p">):</span>
+        <span class="k">return</span> <span class="n">X</span><span class="o">.</span><span class="n">X</span> <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">StagedData</span><span class="p">)</span> <span class="k">else</span> <span class="n">X</span>
+
+<div class="viewcode-block" id="TCDT.predict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.predict">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">predict</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">:</span> <span class="n">Union</span><span class="p">[</span><span class="n">StagedData</span><span class="p">,</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">]])</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Online application.</span>
+
+<span class="sd">        Every object enters at ``t_1`` and moves on while it is deferred and still</span>
+<span class="sd">        present in the next risk set.  Returns a DataFrame indexed by object with</span>
+<span class="sd">        columns ``pred`` (1 = alarm raised), ``stage`` (decision time of the last</span>
+<span class="sd">        cell reached, the alarm time if flagged), ``action``, ``leaf`` (cell id)</span>
+<span class="sd">        and ``risk`` (training risk of that cell).</span>
+<span class="sd">        """</span>
+        <span class="n">X</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tables</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="n">ids</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span>
+        <span class="n">out</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"pred"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"action"</span><span class="p">:</span> <span class="s2">""</span><span class="p">,</span> <span class="s2">"leaf"</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">},</span> <span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">)</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">descend</span><span class="p">(</span><span class="n">root</span><span class="p">:</span> <span class="n">Node</span><span class="p">,</span> <span class="n">k</span><span class="p">:</span> <span class="nb">int</span><span class="p">,</span> <span class="n">members</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">):</span>
+            <span class="n">Xk</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">members</span><span class="p">]</span>
+            <span class="n">lv</span> <span class="o">=</span> <span class="p">{</span><span class="n">l</span><span class="o">.</span><span class="n">id</span><span class="p">:</span> <span class="n">l</span> <span class="k">for</span> <span class="n">l</span> <span class="ow">in</span> <span class="n">leaves</span><span class="p">(</span><span class="n">root</span><span class="p">)}</span>
+            <span class="k">for</span> <span class="n">lid</span><span class="p">,</span> <span class="n">pos</span> <span class="ow">in</span> <span class="n">assign</span><span class="p">(</span><span class="n">root</span><span class="p">,</span> <span class="n">Xk</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+                <span class="n">leaf</span><span class="p">,</span> <span class="n">here</span> <span class="o">=</span> <span class="n">lv</span><span class="p">[</span><span class="n">lid</span><span class="p">],</span> <span class="n">members</span><span class="p">[</span><span class="n">pos</span><span class="p">]</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">here</span><span class="p">)</span> <span class="o">==</span> <span class="mi">0</span><span class="p">:</span>
+                    <span class="k">continue</span>
+                <span class="n">go_on</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Index</span><span class="p">([])</span>
+                <span class="k">if</span> <span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span> <span class="ow">and</span> <span class="n">leaf</span><span class="o">.</span><span class="n">cont</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">):</span>
+                    <span class="n">go_on</span> <span class="o">=</span> <span class="n">here</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span><span class="n">X</span><span class="p">[</span><span class="n">k</span><span class="p">]</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+                <span class="n">stay</span> <span class="o">=</span> <span class="n">here</span><span class="o">.</span><span class="n">difference</span><span class="p">(</span><span class="n">go_on</span><span class="p">)</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">stay</span><span class="p">):</span>
+                    <span class="n">out</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">stay</span><span class="p">,</span> <span class="p">[</span><span class="s2">"pred"</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">,</span> <span class="s2">"action"</span><span class="p">,</span> <span class="s2">"leaf"</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">]]</span> <span class="o">=</span> \
+                        <span class="p">[</span><span class="nb">int</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">FLAG</span><span class="p">),</span> <span class="n">k</span><span class="p">,</span> <span class="n">leaf</span><span class="o">.</span><span class="n">action</span><span class="p">,</span> <span class="n">leaf</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">leaf</span><span class="o">.</span><span class="n">risk</span><span class="p">]</span>
+                <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">go_on</span><span class="p">):</span>
+                    <span class="n">descend</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">cont</span><span class="p">,</span> <span class="n">k</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="n">go_on</span><span class="p">)</span>
+
+        <span class="n">descend</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">ids</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">out</span></div>
+
+
+<div class="viewcode-block" id="TCDT.predict_slow">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.predict_slow">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">predict_slow</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Object-by-object version of :meth:`predict`, kept as a readable reference."""</span>
+        <span class="n">X</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tables</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="n">ids</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span>
+        <span class="n">rec</span> <span class="o">=</span> <span class="p">{</span><span class="n">c</span><span class="p">:</span> <span class="p">[]</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"pred"</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">,</span> <span class="s2">"action"</span><span class="p">,</span> <span class="s2">"leaf"</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">)}</span>
+        <span class="n">present</span> <span class="o">=</span> <span class="p">[</span><span class="nb">set</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">index</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">ids</span><span class="p">:</span>
+            <span class="n">node</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="mi">1</span>
+            <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+                <span class="n">leaf</span> <span class="o">=</span> <span class="n">route</span><span class="p">(</span><span class="n">node</span><span class="p">,</span> <span class="n">X</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+                <span class="k">if</span> <span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span> <span class="ow">and</span> <span class="n">leaf</span><span class="o">.</span><span class="n">cont</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">)</span> <span class="ow">and</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">present</span><span class="p">[</span><span class="n">k</span><span class="p">]:</span>
+                    <span class="n">node</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="n">leaf</span><span class="o">.</span><span class="n">cont</span><span class="p">,</span> <span class="n">k</span> <span class="o">+</span> <span class="mi">1</span>
+                    <span class="k">continue</span>
+                <span class="k">break</span>
+            <span class="n">rec</span><span class="p">[</span><span class="s2">"pred"</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">int</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">FLAG</span><span class="p">))</span>
+            <span class="n">rec</span><span class="p">[</span><span class="s2">"stage"</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">k</span><span class="p">)</span>
+            <span class="n">rec</span><span class="p">[</span><span class="s2">"action"</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">action</span><span class="p">)</span>
+            <span class="n">rec</span><span class="p">[</span><span class="s2">"leaf"</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>
+            <span class="n">rec</span><span class="p">[</span><span class="s2">"risk"</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">leaf</span><span class="o">.</span><span class="n">risk</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="TCDT.hazards">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.hazards">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">hazards</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Hazard mode: cell hazard of every object at every stage it is at risk.</span>
+
+<span class="sd">        Columns ``h1..hK`` (NaN after the object has left).  An object reaching a</span>
+<span class="sd">        cell without subtree receives the pooled hazard of the next stage; their</span>
+<span class="sd">        number is stored in ``n_fallback_``.</span>
+<span class="sd">        """</span>
+        <span class="k">assert</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span> <span class="o">==</span> <span class="s2">"hazard"</span>
+        <span class="n">X</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tables</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="n">ids</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span>
+        <span class="n">H</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="p">[</span><span class="sa">f</span><span class="s2">"h</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)])</span>
+        <span class="n">present</span> <span class="o">=</span> <span class="p">[</span><span class="nb">set</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">index</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="n">fallback</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">stage_hazards</span><span class="p">()</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">n_fallback_</span> <span class="o">=</span> <span class="mi">0</span>
+        <span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">ids</span><span class="p">:</span>
+            <span class="n">node</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="mi">1</span>
+            <span class="k">while</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">present</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]:</span>
+                <span class="k">if</span> <span class="n">node</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>                       <span class="c1"># cell without subtree: no training object reached t_k</span>
+                    <span class="n">H</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"h</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span> <span class="o">=</span> <span class="n">fallback</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span>
+                    <span class="bp">self</span><span class="o">.</span><span class="n">n_fallback_</span> <span class="o">+=</span> <span class="mi">1</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">leaf</span> <span class="o">=</span> <span class="n">route</span><span class="p">(</span><span class="n">node</span><span class="p">,</span> <span class="n">X</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">i</span><span class="p">])</span>
+                    <span class="n">H</span><span class="o">.</span><span class="n">at</span><span class="p">[</span><span class="n">i</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"h</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span><span class="p">]</span> <span class="o">=</span> <span class="n">leaf</span><span class="o">.</span><span class="n">risk</span>
+                    <span class="n">node</span> <span class="o">=</span> <span class="n">leaf</span><span class="o">.</span><span class="n">cont</span>
+                <span class="n">k</span> <span class="o">+=</span> <span class="mi">1</span>
+                <span class="k">if</span> <span class="n">k</span> <span class="o">&gt;</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span><span class="p">:</span>
+                    <span class="k">break</span>
+        <span class="k">return</span> <span class="n">H</span></div>
+
+
+<div class="viewcode-block" id="TCDT.survival">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.survival">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">survival</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Hazard mode: estimated probability of no event beyond ``t_{k+1}``.</span>
+
+<span class="sd">        ``S_k = prod_{j &lt;= k} (1 - h_j)`` along the cells of the object; the</span>
+<span class="sd">        cells become known one decision time after the other, so the columns</span>
+<span class="sd">        ``S1..SK`` describe the course of an object as it unfolds.</span>
+<span class="sd">        """</span>
+        <span class="n">H</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">hazards</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="n">S</span> <span class="o">=</span> <span class="p">(</span><span class="mf">1.0</span> <span class="o">-</span> <span class="n">H</span><span class="p">)</span><span class="o">.</span><span class="n">cumprod</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">skipna</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
+        <span class="n">S</span><span class="o">.</span><span class="n">columns</span> <span class="o">=</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"S</span><span class="si">{</span><span class="n">k</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)]</span>
+        <span class="k">return</span> <span class="n">S</span></div>
+
+
+<div class="viewcode-block" id="TCDT.stage_hazards">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.stage_hazards">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">stage_hazards</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="nb">float</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Hazard of every period pooled over the cells of the stage."""</span>
+        <span class="n">out</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span> <span class="o">+</span> <span class="mi">1</span><span class="p">):</span>
+            <span class="n">cells</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="bp">self</span><span class="o">.</span><span class="n">nodes</span><span class="p">()</span> <span class="k">if</span> <span class="n">n</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"leaf"</span> <span class="ow">and</span> <span class="n">n</span><span class="o">.</span><span class="n">stage</span> <span class="o">==</span> <span class="n">k</span><span class="p">]</span>
+            <span class="n">n</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">n</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">cells</span><span class="p">)</span>
+            <span class="n">out</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="nb">sum</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">risk</span> <span class="o">*</span> <span class="n">c</span><span class="o">.</span><span class="n">n</span> <span class="k">for</span> <span class="n">c</span> <span class="ow">in</span> <span class="n">cells</span><span class="p">)</span> <span class="o">/</span> <span class="n">n</span> <span class="k">if</span> <span class="n">n</span> <span class="k">else</span> <span class="nb">float</span><span class="p">(</span><span class="s2">"nan"</span><span class="p">))</span>
+        <span class="k">return</span> <span class="n">out</span></div>
+
+
+    <span class="c1"># -- explanation --------------------------------------------------------</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">_name</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">f</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+        <span class="n">names</span> <span class="o">=</span> <span class="n">names</span> <span class="k">if</span> <span class="n">names</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"names_"</span><span class="p">,</span> <span class="p">{})</span>
+        <span class="k">return</span> <span class="n">names</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="n">f</span><span class="p">)</span>
+
+<div class="viewcode-block" id="TCDT.explain">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.explain">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">explain</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">object_id</span><span class="p">,</span> <span class="n">X</span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""The path of one object: every test it answered and its final action.</span>
+
+<span class="sd">        Returns one row per split test (decision time, variable, value, threshold,</span>
+<span class="sd">        answer) and a last row with the action of the cell reached.</span>
+<span class="sd">        """</span>
+        <span class="n">X</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">_tables</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="n">present</span> <span class="o">=</span> <span class="p">[</span><span class="nb">set</span><span class="p">(</span><span class="n">x</span><span class="o">.</span><span class="n">index</span><span class="p">)</span> <span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="n">X</span><span class="p">]</span>
+        <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+        <span class="n">node</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="mi">1</span>
+        <span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
+            <span class="n">x</span> <span class="o">=</span> <span class="n">X</span><span class="p">[</span><span class="n">k</span> <span class="o">-</span> <span class="mi">1</span><span class="p">]</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">object_id</span><span class="p">]</span>
+            <span class="n">nd</span> <span class="o">=</span> <span class="n">node</span>
+            <span class="k">while</span> <span class="n">nd</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span><span class="p">:</span>
+                <span class="n">v</span> <span class="o">=</span> <span class="n">x</span><span class="p">[</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">]</span>
+                <span class="n">go_left</span> <span class="o">=</span> <span class="n">nd</span><span class="o">.</span><span class="n">nan_left</span> <span class="k">if</span> <span class="n">pd</span><span class="o">.</span><span class="n">isna</span><span class="p">(</span><span class="n">v</span><span class="p">)</span> <span class="k">else</span> <span class="n">v</span> <span class="o">&lt;=</span> <span class="n">nd</span><span class="o">.</span><span class="n">threshold</span>
+                <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"decision time"</span><span class="p">:</span> <span class="n">k</span><span class="p">,</span> <span class="s2">"variable"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">_name</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span> <span class="n">names</span><span class="p">),</span> <span class="s2">"value"</span><span class="p">:</span> <span class="n">v</span><span class="p">,</span>
+                             <span class="s2">"test"</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"&lt;= </span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">threshold</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span><span class="p">,</span> <span class="s2">"answer"</span><span class="p">:</span> <span class="s2">"yes"</span> <span class="k">if</span> <span class="n">go_left</span> <span class="k">else</span> <span class="s2">"no"</span><span class="p">,</span>
+                             <span class="s2">"n"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="p">})</span>
+                <span class="n">nd</span> <span class="o">=</span> <span class="n">nd</span><span class="o">.</span><span class="n">left</span> <span class="k">if</span> <span class="n">go_left</span> <span class="k">else</span> <span class="n">nd</span><span class="o">.</span><span class="n">right</span>
+            <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span> <span class="ow">and</span> <span class="n">nd</span><span class="o">.</span><span class="n">cont</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">)</span> <span class="ow">and</span> <span class="n">object_id</span> <span class="ow">in</span> <span class="n">present</span><span class="p">[</span><span class="n">k</span><span class="p">]:</span>
+                <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"decision time"</span><span class="p">:</span> <span class="n">k</span><span class="p">,</span> <span class="s2">"variable"</span><span class="p">:</span> <span class="s2">"(cell)"</span><span class="p">,</span> <span class="s2">"value"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="s2">"test"</span><span class="p">:</span> <span class="s2">""</span><span class="p">,</span>
+                             <span class="s2">"answer"</span><span class="p">:</span> <span class="s2">"defer"</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="p">})</span>
+                <span class="n">node</span><span class="p">,</span> <span class="n">k</span> <span class="o">=</span> <span class="n">nd</span><span class="o">.</span><span class="n">cont</span><span class="p">,</span> <span class="n">k</span> <span class="o">+</span> <span class="mi">1</span>
+                <span class="k">continue</span>
+            <span class="n">final</span> <span class="o">=</span> <span class="n">_ACTION_TEXT</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">action</span><span class="p">,</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">k</span> <span class="o">&lt;</span> <span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">)</span> <span class="ow">and</span> <span class="n">object_id</span> <span class="ow">not</span> <span class="ow">in</span> <span class="n">present</span><span class="p">[</span><span class="n">k</span><span class="p">]:</span>
+                    <span class="n">final</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"no alarm (left before t</span><span class="si">{</span><span class="n">k</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">)"</span>
+                <span class="k">else</span><span class="p">:</span>
+                    <span class="n">final</span> <span class="o">=</span> <span class="s2">"no alarm (cell without subtree)"</span>
+            <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"decision time"</span><span class="p">:</span> <span class="n">k</span><span class="p">,</span> <span class="s2">"variable"</span><span class="p">:</span> <span class="s2">"(cell)"</span><span class="p">,</span> <span class="s2">"value"</span><span class="p">:</span> <span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="s2">"test"</span><span class="p">:</span> <span class="s2">""</span><span class="p">,</span>
+                         <span class="s2">"answer"</span><span class="p">:</span> <span class="n">final</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="p">})</span>
+            <span class="k">break</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="TCDT.rules">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.rules">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">rules</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">digits</span><span class="p">:</span> <span class="nb">int</span> <span class="o">=</span> <span class="mi">3</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""All decision rules of the staged tree, one row per final cell.</span>
+
+<span class="sd">        A rule lists the conditions in the order in which they are checked, each</span>
+<span class="sd">        with its decision time, and the decision of the cell it leads to.</span>
+<span class="sd">        """</span>
+        <span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">fmt</span><span class="p">(</span><span class="n">v</span><span class="p">):</span>
+            <span class="k">return</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">v</span><span class="si">:</span><span class="s2">.</span><span class="si">{</span><span class="n">digits</span><span class="si">}</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">rec</span><span class="p">(</span><span class="n">nd</span><span class="p">,</span> <span class="n">conds</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span><span class="p">:</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="n">conds</span> <span class="o">+</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"[t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_name</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span><span class="w"> </span><span class="n">names</span><span class="p">)</span><span class="si">}</span><span class="s2"> &lt;= </span><span class="si">{</span><span class="n">fmt</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">threshold</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">])</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="n">conds</span> <span class="o">+</span> <span class="p">[</span><span class="sa">f</span><span class="s2">"[t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="bp">self</span><span class="o">.</span><span class="n">_name</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span><span class="w"> </span><span class="n">names</span><span class="p">)</span><span class="si">}</span><span class="s2"> &gt; </span><span class="si">{</span><span class="n">fmt</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">threshold</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">])</span>
+            <span class="k">elif</span> <span class="n">nd</span><span class="o">.</span><span class="n">cont</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">cont</span><span class="p">,</span> <span class="n">conds</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">FLAG</span><span class="p">:</span>
+                    <span class="n">dec</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"alarm at t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">"</span>
+                <span class="k">elif</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">CLEAR</span> <span class="ow">or</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span><span class="p">:</span>
+                    <span class="n">dec</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"no alarm (t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">)"</span>
+                <span class="k">else</span><span class="p">:</span>                                   <span class="c1"># hazard mode</span>
+                    <span class="n">dec</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">"hazard </span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2"> (t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">)"</span>
+                <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">({</span><span class="s2">"rule"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"conditions"</span><span class="p">:</span> <span class="s2">" and "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">conds</span><span class="p">)</span> <span class="k">if</span> <span class="n">conds</span> <span class="k">else</span> <span class="s2">"all objects"</span><span class="p">,</span>
+                             <span class="s2">"decision"</span><span class="p">:</span> <span class="n">dec</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"risk"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">:</span> <span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="p">})</span>
+
+        <span class="n">rec</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="p">[])</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">rows</span><span class="p">)</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="s2">"rule"</span><span class="p">)</span></div>
+
+
+    <span class="c1"># -- description --------------------------------------------------------</span>
+<div class="viewcode-block" id="TCDT.nodes">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.nodes">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">nodes</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">List</span><span class="p">[</span><span class="n">Node</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""All nodes of the staged tree, depth first."""</span>
+        <span class="n">out</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">rec</span><span class="p">(</span><span class="n">nd</span><span class="p">):</span>
+            <span class="k">if</span> <span class="n">nd</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+                <span class="k">return</span>
+            <span class="n">out</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">nd</span><span class="p">)</span>
+            <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span><span class="p">:</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">left</span><span class="p">)</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">right</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">cont</span><span class="p">)</span>
+
+        <span class="n">rec</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">out</span></div>
+
+
+<div class="viewcode-block" id="TCDT.summary">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.summary">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">summary</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">float</span><span class="p">]:</span>
+<span class="w">        </span><span class="sd">"""Splits, decision cells, alarm cells, temporal consistency index and</span>
+<span class="sd">        the number of splits that change an action or a later rule."""</span>
+        <span class="n">nd</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">nodes</span><span class="p">()</span>
+        <span class="n">final</span> <span class="o">=</span> <span class="p">[</span><span class="n">n</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">nd</span> <span class="k">if</span> <span class="n">n</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"leaf"</span> <span class="ow">and</span> <span class="n">n</span><span class="o">.</span><span class="n">action</span> <span class="ow">in</span> <span class="p">(</span><span class="n">FLAG</span><span class="p">,</span> <span class="n">CLEAR</span><span class="p">)]</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"splits"</span><span class="p">:</span> <span class="nb">sum</span><span class="p">(</span><span class="n">n</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">nd</span><span class="p">),</span>
+                <span class="s2">"decision_leaves"</span><span class="p">:</span> <span class="nb">len</span><span class="p">(</span><span class="n">final</span><span class="p">),</span>
+                <span class="s2">"flag_leaves"</span><span class="p">:</span> <span class="nb">sum</span><span class="p">(</span><span class="n">n</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">FLAG</span> <span class="k">for</span> <span class="n">n</span> <span class="ow">in</span> <span class="n">final</span><span class="p">),</span>
+                <span class="s2">"tci"</span><span class="p">:</span> <span class="n">tci</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">n</span><span class="p">:</span> <span class="n">n</span><span class="o">.</span><span class="n">stage</span><span class="p">),</span>
+                <span class="s2">"relevant_splits"</span><span class="p">:</span> <span class="n">relevant_splits</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span><span class="o">.</span><span class="n">tau</span><span class="p">)}</span></div>
+
+
+<div class="viewcode-block" id="TCDT.to_text">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.to_text">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_text</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">fmt</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Indented rule listing of the whole staged tree."""</span>
+        <span class="n">names</span> <span class="o">=</span> <span class="n">names</span> <span class="k">if</span> <span class="n">names</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="k">else</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"names_"</span><span class="p">,</span> <span class="p">{})</span>
+        <span class="n">fmt</span> <span class="o">=</span> <span class="n">fmt</span> <span class="ow">or</span> <span class="p">(</span><span class="k">lambda</span> <span class="n">f</span><span class="p">,</span> <span class="n">thr</span><span class="p">,</span> <span class="n">left</span><span class="p">:</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">names</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">f</span><span class="p">,</span><span class="w"> </span><span class="n">f</span><span class="p">)</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="s1">'&lt;='</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">left</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">'&gt;'</span><span class="si">}</span><span class="s2"> </span><span class="si">{</span><span class="n">thr</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+        <span class="n">lines</span> <span class="o">=</span> <span class="p">[]</span>
+
+        <span class="k">def</span><span class="w"> </span><span class="nf">rec</span><span class="p">(</span><span class="n">nd</span><span class="p">,</span> <span class="n">ind</span><span class="p">):</span>
+            <span class="n">pad</span> <span class="o">=</span> <span class="s2">"  "</span> <span class="o">*</span> <span class="n">ind</span>
+            <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span><span class="p">:</span>
+                <span class="n">pv</span> <span class="o">=</span> <span class="s2">"p&lt;1e-16"</span> <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">p_adj</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">nd</span><span class="o">.</span><span class="n">p_adj</span> <span class="o">&lt;=</span> <span class="mi">0</span> <span class="k">else</span> <span class="sa">f</span><span class="s2">"p=</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">p_adj</span><span class="si">:</span><span class="s2">.2g</span><span class="si">}</span><span class="s2">"</span>
+                <span class="n">lines</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">pad</span><span class="si">}</span><span class="s2">[t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="n">fmt</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span><span class="w"> </span><span class="n">nd</span><span class="o">.</span><span class="n">threshold</span><span class="p">,</span><span class="w"> </span><span class="kc">True</span><span class="p">)</span><span class="si">}</span><span class="s2">   (n=</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="si">}</span><span class="s2">, </span><span class="si">{</span><span class="n">pv</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="n">ind</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+                <span class="n">lines</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">pad</span><span class="si">}</span><span class="s2">[t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">] </span><span class="si">{</span><span class="n">fmt</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span><span class="w"> </span><span class="n">nd</span><span class="o">.</span><span class="n">threshold</span><span class="p">,</span><span class="w"> </span><span class="kc">False</span><span class="p">)</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+                <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="n">ind</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+            <span class="k">else</span><span class="p">:</span>
+                <span class="n">tag</span> <span class="o">=</span> <span class="p">{</span><span class="n">FLAG</span><span class="p">:</span> <span class="s2">"FLAG"</span><span class="p">,</span> <span class="n">DEFER</span><span class="p">:</span> <span class="s2">"defer"</span><span class="p">,</span> <span class="n">CLEAR</span><span class="p">:</span> <span class="s2">"clear"</span><span class="p">}</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">action</span><span class="p">,</span> <span class="s2">"cell"</span><span class="p">)</span>
+                <span class="n">extra</span> <span class="o">=</span> <span class="sa">f</span><span class="s2">", at risk at t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="w"> </span><span class="o">+</span><span class="w"> </span><span class="mi">1</span><span class="si">}</span><span class="s2">: </span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">n_next</span><span class="si">}</span><span class="s2">"</span> <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">action</span> <span class="o">==</span> <span class="n">DEFER</span> <span class="k">else</span> <span class="s2">""</span>
+                <span class="n">lines</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">pad</span><span class="si">}</span><span class="s2">-&gt; </span><span class="si">{</span><span class="n">tag</span><span class="si">}</span><span class="s2"> at t</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">stage</span><span class="si">}</span><span class="s2">: n=</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">n</span><span class="si">}</span><span class="s2">, risk=</span><span class="si">{</span><span class="n">nd</span><span class="o">.</span><span class="n">risk</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}{</span><span class="n">extra</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+                <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">cont</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span><span class="p">:</span>
+                    <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">cont</span><span class="p">,</span> <span class="n">ind</span> <span class="o">+</span> <span class="mi">1</span><span class="p">)</span>
+
+        <span class="n">rec</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="mi">0</span><span class="p">)</span>
+        <span class="k">return</span> <span class="s2">"</span><span class="se">\n</span><span class="s2">"</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">lines</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="TCDT.questions">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.questions">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">questions</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Number of split tests applied to every object until its final decision."""</span>
+        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">X</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">p</span><span class="p">[</span><span class="s2">"leaf"</span><span class="p">]</span><span class="o">.</span><span class="n">map</span><span class="p">(</span><span class="n">questions_to_leaf</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">))</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="nb">float</span><span class="p">)</span></div>
+
+
+    <span class="c1"># -- visual output ------------------------------------------------------</span>
+<div class="viewcode-block" id="TCDT.plot">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.plot">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">plot</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">):</span>
+<span class="w">        </span><span class="sd">"""Draw the staged tree with matplotlib (see :func:`tcdtree.viz.plot_tree`)."""</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">.viz</span><span class="w"> </span><span class="kn">import</span> <span class="n">plot_tree</span>
+        <span class="k">return</span> <span class="n">plot_tree</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">ax</span><span class="o">=</span><span class="n">ax</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="n">names</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span></div>
+
+
+<div class="viewcode-block" id="TCDT.to_tikz">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.to_tikz">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_tikz</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">names</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">str</span><span class="p">]]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">str</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""TikZ code of the staged tree (see :func:`tcdtree.tikz.tree_to_tikz`)."""</span>
+        <span class="kn">from</span><span class="w"> </span><span class="nn">.tikz</span><span class="w"> </span><span class="kn">import</span> <span class="n">tree_to_tikz</span>
+        <span class="k">return</span> <span class="n">tree_to_tikz</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">names</span><span class="o">=</span><span class="n">names</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span></div>
+
+
+    <span class="c1"># -- persistence --------------------------------------------------------</span>
+<div class="viewcode-block" id="TCDT.to_dict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.TCDT.html#tcdtree.tree.TCDT.to_dict">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_dict</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">dict</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Complete, JSON-serialisable description of the fitted tree."""</span>
+        <span class="k">return</span> <span class="p">{</span><span class="s2">"format"</span><span class="p">:</span> <span class="s2">"tcdtree"</span><span class="p">,</span> <span class="s2">"version"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s2">"mode"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">mode</span><span class="p">,</span> <span class="s2">"params"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span><span class="o">.</span><span class="vm">__dict__</span><span class="o">.</span><span class="n">copy</span><span class="p">(),</span>
+                <span class="s2">"K"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">K</span><span class="p">,</span> <span class="s2">"features"</span><span class="p">:</span> <span class="bp">self</span><span class="o">.</span><span class="n">features_</span><span class="p">,</span> <span class="s2">"names"</span><span class="p">:</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"names_"</span><span class="p">,</span> <span class="p">{}),</span>
+                <span class="s2">"times"</span><span class="p">:</span> <span class="nb">getattr</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s2">"times_"</span><span class="p">,</span> <span class="kc">None</span><span class="p">),</span> <span class="s2">"root"</span><span class="p">:</span> <span class="n">node_to_dict</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)}</span></div>
+
+
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_dict</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">d</span><span class="p">:</span> <span class="nb">dict</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">TCDT</span><span class="p">:</span>
+        <span class="n">t</span> <span class="o">=</span> <span class="bp">cls</span><span class="p">(</span><span class="n">Params</span><span class="p">(</span><span class="o">**</span><span class="n">d</span><span class="p">[</span><span class="s2">"params"</span><span class="p">]),</span> <span class="n">mode</span><span class="o">=</span><span class="n">d</span><span class="p">[</span><span class="s2">"mode"</span><span class="p">])</span>
+        <span class="n">t</span><span class="o">.</span><span class="n">K</span><span class="p">,</span> <span class="n">t</span><span class="o">.</span><span class="n">features_</span> <span class="o">=</span> <span class="n">d</span><span class="p">[</span><span class="s2">"K"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="s2">"features"</span><span class="p">]</span>
+        <span class="n">t</span><span class="o">.</span><span class="n">names_</span><span class="p">,</span> <span class="n">t</span><span class="o">.</span><span class="n">times_</span> <span class="o">=</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"names"</span><span class="p">,</span> <span class="p">{}),</span> <span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"times"</span><span class="p">)</span>
+        <span class="n">t</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="n">node_from_dict</span><span class="p">(</span><span class="n">d</span><span class="p">[</span><span class="s2">"root"</span><span class="p">])</span>
+        <span class="k">return</span> <span class="n">t</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">to_json</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">path</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">str</span><span class="p">]:</span>
+        <span class="n">s</span> <span class="o">=</span> <span class="n">json</span><span class="o">.</span><span class="n">dumps</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">to_dict</span><span class="p">(),</span> <span class="o">**</span><span class="p">{</span><span class="s2">"indent"</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="o">**</span><span class="n">kw</span><span class="p">})</span>
+        <span class="k">if</span> <span class="n">path</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+            <span class="k">return</span> <span class="n">s</span>
+        <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="s2">"w"</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span> <span class="k">as</span> <span class="n">fh</span><span class="p">:</span>
+            <span class="n">fh</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">s</span><span class="p">)</span>
+        <span class="k">return</span> <span class="kc">None</span>
+
+    <span class="nd">@classmethod</span>
+    <span class="k">def</span><span class="w"> </span><span class="nf">from_json</span><span class="p">(</span><span class="bp">cls</span><span class="p">,</span> <span class="n">path_or_text</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">TCDT</span><span class="p">:</span>
+        <span class="n">text</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">path_or_text</span><span class="p">)</span>
+        <span class="k">if</span> <span class="ow">not</span> <span class="n">text</span><span class="o">.</span><span class="n">lstrip</span><span class="p">()</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s2">"{"</span><span class="p">):</span>
+            <span class="k">with</span> <span class="nb">open</span><span class="p">(</span><span class="n">path_or_text</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">"utf-8"</span><span class="p">)</span> <span class="k">as</span> <span class="n">fh</span><span class="p">:</span>
+                <span class="n">text</span> <span class="o">=</span> <span class="n">fh</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
+        <span class="k">return</span> <span class="bp">cls</span><span class="o">.</span><span class="n">from_dict</span><span class="p">(</span><span class="n">json</span><span class="o">.</span><span class="n">loads</span><span class="p">(</span><span class="n">text</span><span class="p">))</span></div>
+
+
+
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<span class="c1"># A single (unstaged) conditional-inference tree and cascades of them</span>
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<div class="viewcode-block" id="SingleTree">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.SingleTree.html#tcdtree.tree.SingleTree">[docs]</a>
+<span class="k">class</span><span class="w"> </span><span class="nc">SingleTree</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""One conditional-inference tree on a single feature table (no staging)."""</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">params</span><span class="p">:</span> <span class="n">Params</span> <span class="o">=</span> <span class="kc">None</span><span class="p">,</span> <span class="n">maxdepth</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">int</span><span class="p">]</span> <span class="o">=</span> <span class="kc">None</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">par</span> <span class="o">=</span> <span class="n">Params</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="o">**</span><span class="p">(</span><span class="n">params</span> <span class="ow">or</span> <span class="n">Params</span><span class="p">())</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">,</span> <span class="s2">"maxdepth"</span><span class="p">:</span> <span class="n">maxdepth</span><span class="p">})</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">fit</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">,</span> <span class="n">y</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">):</span>
+        <span class="bp">self</span><span class="o">.</span><span class="n">root</span> <span class="o">=</span> <span class="n">grow</span><span class="p">(</span><span class="n">X</span><span class="p">,</span> <span class="n">y</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="p">]</span><span class="o">.</span><span class="n">to_numpy</span><span class="p">(</span><span class="nb">int</span><span class="p">),</span> <span class="mi">0</span><span class="p">,</span> <span class="bp">self</span><span class="o">.</span><span class="n">par</span><span class="p">,</span> <span class="n">_Counter</span><span class="p">())</span>
+        <span class="k">return</span> <span class="bp">self</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">predict_risk</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+        <span class="n">risk</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">empty</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">))</span>
+        <span class="n">lv</span> <span class="o">=</span> <span class="p">{</span><span class="n">l</span><span class="o">.</span><span class="n">id</span><span class="p">:</span> <span class="n">l</span> <span class="k">for</span> <span class="n">l</span> <span class="ow">in</span> <span class="n">leaves</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)}</span>
+        <span class="k">for</span> <span class="n">lid</span><span class="p">,</span> <span class="n">idx</span> <span class="ow">in</span> <span class="n">assign</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="n">risk</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">lv</span><span class="p">[</span><span class="n">lid</span><span class="p">]</span><span class="o">.</span><span class="n">risk</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">risk</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="p">)</span>
+
+    <span class="k">def</span><span class="w"> </span><span class="nf">n_splits</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="nb">int</span><span class="p">:</span>
+        <span class="k">def</span><span class="w"> </span><span class="nf">rec</span><span class="p">(</span><span class="n">nd</span><span class="p">):</span>
+            <span class="k">return</span> <span class="mi">0</span> <span class="k">if</span> <span class="n">nd</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"leaf"</span> <span class="k">else</span> <span class="mi">1</span> <span class="o">+</span> <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">left</span><span class="p">)</span> <span class="o">+</span> <span class="n">rec</span><span class="p">(</span><span class="n">nd</span><span class="o">.</span><span class="n">right</span><span class="p">)</span>
+        <span class="k">return</span> <span class="n">rec</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)</span>
+
+<div class="viewcode-block" id="SingleTree.questions">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.SingleTree.html#tcdtree.tree.SingleTree.questions">[docs]</a>
+    <span class="k">def</span><span class="w"> </span><span class="nf">questions</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">X</span><span class="p">:</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">:</span>
+<span class="w">        </span><span class="sd">"""Number of split tests applied to every row of X."""</span>
+        <span class="n">q</span><span class="p">,</span> <span class="n">depth</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">zeros</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">X</span><span class="p">)),</span> <span class="n">questions_to_leaf</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">)</span>
+        <span class="k">for</span> <span class="n">lid</span><span class="p">,</span> <span class="n">idx</span> <span class="ow">in</span> <span class="n">assign</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">root</span><span class="p">,</span> <span class="n">X</span><span class="p">)</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
+            <span class="n">q</span><span class="p">[</span><span class="n">idx</span><span class="p">]</span> <span class="o">=</span> <span class="n">depth</span><span class="p">[</span><span class="n">lid</span><span class="p">]</span>
+        <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="n">q</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">X</span><span class="o">.</span><span class="n">index</span><span class="p">)</span></div>
+</div>
+
+
+
+<div class="viewcode-block" id="cascade_predict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.cascade_predict.html#tcdtree.tree.cascade_predict">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">cascade_predict</span><span class="p">(</span><span class="n">risk_by_stage</span><span class="p">:</span> <span class="n">Sequence</span><span class="p">[</span><span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">],</span> <span class="n">tau</span><span class="p">:</span> <span class="nb">float</span> <span class="o">=</span> <span class="mf">0.5</span><span class="p">)</span> <span class="o">-&gt;</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">:</span>
+<span class="w">    </span><span class="sd">"""Turn stage-wise risk scores into an early-warning policy.</span>
+
+<span class="sd">    Each score is defined on its own risk set; an object is flagged at the first</span>
+<span class="sd">    decision time at which its risk reaches ``tau``.</span>
+<span class="sd">    """</span>
+    <span class="n">ids</span> <span class="o">=</span> <span class="n">risk_by_stage</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">index</span>
+    <span class="n">pred</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">)</span>
+    <span class="n">stage</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">Series</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="n">index</span><span class="o">=</span><span class="n">ids</span><span class="p">)</span>
+    <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="nb">enumerate</span><span class="p">(</span><span class="n">risk_by_stage</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
+        <span class="n">r</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">reindex</span><span class="p">(</span><span class="n">ids</span><span class="p">)</span>
+        <span class="n">at_risk</span> <span class="o">=</span> <span class="n">r</span><span class="o">.</span><span class="n">notna</span><span class="p">()</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">pred</span> <span class="o">==</span> <span class="mi">0</span><span class="p">)</span>
+        <span class="n">stage</span><span class="p">[</span><span class="n">at_risk</span><span class="p">]</span> <span class="o">=</span> <span class="n">k</span>
+        <span class="n">pred</span><span class="p">[</span><span class="n">at_risk</span> <span class="o">&amp;</span> <span class="p">(</span><span class="n">r</span> <span class="o">&gt;=</span> <span class="n">tau</span><span class="p">)]</span> <span class="o">=</span> <span class="mi">1</span>
+    <span class="k">return</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">({</span><span class="s2">"pred"</span><span class="p">:</span> <span class="n">pred</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">:</span> <span class="n">stage</span><span class="p">})</span></div>
+
+
+
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<span class="c1"># Serialisation</span>
+<span class="c1"># ----------------------------------------------------------------------------</span>
+<div class="viewcode-block" id="tree_to_dict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.tree_to_dict.html#tcdtree.tree.tree_to_dict">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">tree_to_dict</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Node</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">dict</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Nested dictionary of a (staged) tree in the compact format of the paper scripts."""</span>
+    <span class="k">if</span> <span class="n">node</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">d</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"id"</span><span class="p">:</span> <span class="n">node</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">:</span> <span class="n">node</span><span class="o">.</span><span class="n">stage</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">:</span> <span class="n">node</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"n_pos"</span><span class="p">:</span> <span class="n">node</span><span class="o">.</span><span class="n">n_pos</span><span class="p">,</span>
+         <span class="s2">"risk"</span><span class="p">:</span> <span class="kc">None</span> <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">n</span> <span class="o">==</span> <span class="mi">0</span> <span class="k">else</span> <span class="n">node</span><span class="o">.</span><span class="n">n_pos</span> <span class="o">/</span> <span class="n">node</span><span class="o">.</span><span class="n">n</span><span class="p">,</span> <span class="s2">"kind"</span><span class="p">:</span> <span class="n">node</span><span class="o">.</span><span class="n">kind</span><span class="p">}</span>
+    <span class="k">if</span> <span class="n">node</span><span class="o">.</span><span class="n">kind</span> <span class="o">==</span> <span class="s2">"split"</span><span class="p">:</span>
+        <span class="n">d</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">feature</span><span class="o">=</span><span class="n">node</span><span class="o">.</span><span class="n">feature</span><span class="p">,</span> <span class="n">threshold</span><span class="o">=</span><span class="n">node</span><span class="o">.</span><span class="n">threshold</span><span class="p">,</span> <span class="n">p_adj</span><span class="o">=</span><span class="n">node</span><span class="o">.</span><span class="n">p_adj</span><span class="p">,</span>
+                 <span class="n">left</span><span class="o">=</span><span class="n">tree_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">left</span><span class="p">),</span> <span class="n">right</span><span class="o">=</span><span class="n">tree_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">right</span><span class="p">))</span>
+    <span class="k">else</span><span class="p">:</span>
+        <span class="n">d</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">action</span><span class="o">=</span><span class="n">node</span><span class="o">.</span><span class="n">action</span><span class="p">,</span> <span class="n">n_next</span><span class="o">=</span><span class="n">node</span><span class="o">.</span><span class="n">n_next</span><span class="p">,</span> <span class="n">cont</span><span class="o">=</span><span class="n">tree_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">cont</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">d</span></div>
+
+
+
+<span class="k">def</span><span class="w"> </span><span class="nf">_plain</span><span class="p">(</span><span class="n">v</span><span class="p">):</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">floating</span><span class="p">,)):</span>
+        <span class="k">return</span> <span class="nb">float</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">integer</span><span class="p">,)):</span>
+        <span class="k">return</span> <span class="nb">int</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+    <span class="k">if</span> <span class="nb">isinstance</span><span class="p">(</span><span class="n">v</span><span class="p">,</span> <span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">bool_</span><span class="p">,)):</span>
+        <span class="k">return</span> <span class="nb">bool</span><span class="p">(</span><span class="n">v</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">v</span>
+
+
+<div class="viewcode-block" id="node_to_dict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.node_to_dict.html#tcdtree.tree.node_to_dict">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">node_to_dict</span><span class="p">(</span><span class="n">node</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Node</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">dict</span><span class="p">]:</span>
+<span class="w">    </span><span class="sd">"""Complete nested dictionary of a node and everything below it."""</span>
+    <span class="k">if</span> <span class="n">node</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">d</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">_plain</span><span class="p">(</span><span class="nb">getattr</span><span class="p">(</span><span class="n">node</span><span class="p">,</span> <span class="n">k</span><span class="p">))</span> <span class="k">for</span> <span class="n">k</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"id"</span><span class="p">,</span> <span class="s2">"stage"</span><span class="p">,</span> <span class="s2">"depth"</span><span class="p">,</span> <span class="s2">"n"</span><span class="p">,</span> <span class="s2">"n_pos"</span><span class="p">,</span> <span class="s2">"kind"</span><span class="p">,</span> <span class="s2">"feature"</span><span class="p">,</span>
+                                                <span class="s2">"threshold"</span><span class="p">,</span> <span class="s2">"p_adj"</span><span class="p">,</span> <span class="s2">"stat"</span><span class="p">,</span> <span class="s2">"nan_left"</span><span class="p">,</span> <span class="s2">"action"</span><span class="p">,</span> <span class="s2">"n_next"</span><span class="p">,</span>
+                                                <span class="s2">"h"</span><span class="p">,</span> <span class="s2">"n_cens"</span><span class="p">)}</span>
+    <span class="n">d</span><span class="p">[</span><span class="s2">"left"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="s2">"right"</span><span class="p">],</span> <span class="n">d</span><span class="p">[</span><span class="s2">"cont"</span><span class="p">]</span> <span class="o">=</span> <span class="n">node_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">left</span><span class="p">),</span> <span class="n">node_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">right</span><span class="p">),</span> <span class="n">node_to_dict</span><span class="p">(</span><span class="n">node</span><span class="o">.</span><span class="n">cont</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">d</span></div>
+
+
+
+<div class="viewcode-block" id="node_from_dict">
+<a class="viewcode-back" href="../../api/generated/tcdtree.tree.node_from_dict.html#tcdtree.tree.node_from_dict">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">node_from_dict</span><span class="p">(</span><span class="n">d</span><span class="p">:</span> <span class="n">Optional</span><span class="p">[</span><span class="nb">dict</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="n">Optional</span><span class="p">[</span><span class="n">Node</span><span class="p">]:</span>
+    <span class="k">if</span> <span class="n">d</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
+        <span class="k">return</span> <span class="kc">None</span>
+    <span class="n">kw</span> <span class="o">=</span> <span class="p">{</span><span class="n">k</span><span class="p">:</span> <span class="n">v</span> <span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">d</span><span class="o">.</span><span class="n">items</span><span class="p">()</span> <span class="k">if</span> <span class="n">k</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s2">"left"</span><span class="p">,</span> <span class="s2">"right"</span><span class="p">,</span> <span class="s2">"cont"</span><span class="p">)}</span>
+    <span class="n">nd</span> <span class="o">=</span> <span class="n">Node</span><span class="p">(</span><span class="o">**</span><span class="n">kw</span><span class="p">)</span>
+    <span class="n">nd</span><span class="o">.</span><span class="n">left</span><span class="p">,</span> <span class="n">nd</span><span class="o">.</span><span class="n">right</span><span class="p">,</span> <span class="n">nd</span><span class="o">.</span><span class="n">cont</span> <span class="o">=</span> <span class="n">node_from_dict</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"left"</span><span class="p">)),</span> <span class="n">node_from_dict</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"right"</span><span class="p">)),</span> <span class="n">node_from_dict</span><span class="p">(</span><span class="n">d</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s2">"cont"</span><span class="p">))</span>
+    <span class="k">return</span> <span class="n">nd</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, László Gadár, János Abonyi.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

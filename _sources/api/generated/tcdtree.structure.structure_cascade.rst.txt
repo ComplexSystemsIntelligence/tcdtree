@@ -1,0 +1,12 @@
+﻿tcdtree.structure.structure\_cascade
+====================================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: structure_cascade
+
+.. include:: tcdtree.structure.structure_cascade.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

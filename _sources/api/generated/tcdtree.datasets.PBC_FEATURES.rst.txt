@@ -1,0 +1,6 @@
+﻿tcdtree.datasets.PBC\_FEATURES
+==============================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autodata:: PBC_FEATURES

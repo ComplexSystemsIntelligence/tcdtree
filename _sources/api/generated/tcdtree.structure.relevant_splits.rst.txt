@@ -1,0 +1,12 @@
+﻿tcdtree.structure.relevant\_splits
+==================================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: relevant_splits
+
+.. include:: tcdtree.structure.relevant_splits.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

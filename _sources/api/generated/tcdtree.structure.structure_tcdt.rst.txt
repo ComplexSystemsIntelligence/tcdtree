@@ -1,0 +1,12 @@
+﻿tcdtree.structure.structure\_tcdt
+=================================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: structure_tcdt
+
+.. include:: tcdtree.structure.structure_tcdt.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

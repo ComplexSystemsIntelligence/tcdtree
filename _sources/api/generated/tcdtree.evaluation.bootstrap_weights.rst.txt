@@ -1,0 +1,12 @@
+﻿tcdtree.evaluation.bootstrap\_weights
+=====================================
+
+.. currentmodule:: tcdtree.evaluation
+
+.. autofunction:: bootstrap_weights
+
+.. include:: tcdtree.evaluation.bootstrap_weights.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

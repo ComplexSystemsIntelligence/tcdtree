@@ -1,0 +1,12 @@
+﻿tcdtree.data.time\_of\_retrospective
+====================================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: time_of_retrospective
+
+.. include:: tcdtree.data.time_of_retrospective.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

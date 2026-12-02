@@ -1,0 +1,12 @@
+﻿tcdtree.structure.iter\_splits
+==============================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: iter_splits
+
+.. include:: tcdtree.structure.iter_splits.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

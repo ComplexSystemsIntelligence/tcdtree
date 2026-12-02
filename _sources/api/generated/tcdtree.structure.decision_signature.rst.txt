@@ -1,0 +1,12 @@
+﻿tcdtree.structure.decision\_signature
+=====================================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: decision_signature
+
+.. include:: tcdtree.structure.decision_signature.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

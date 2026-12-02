@@ -1,0 +1,6 @@
+﻿tcdtree.policies.EXTRA\_COLUMNS
+===============================
+
+.. currentmodule:: tcdtree.policies
+
+.. autodata:: EXTRA_COLUMNS

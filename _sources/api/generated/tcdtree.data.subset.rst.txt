@@ -1,0 +1,12 @@
+﻿tcdtree.data.subset
+===================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: subset
+
+.. include:: tcdtree.data.subset.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

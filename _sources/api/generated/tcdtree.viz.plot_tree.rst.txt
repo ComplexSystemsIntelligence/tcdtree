@@ -1,0 +1,12 @@
+﻿tcdtree.viz.plot\_tree
+======================
+
+.. currentmodule:: tcdtree.viz
+
+.. autofunction:: plot_tree
+
+.. include:: tcdtree.viz.plot_tree.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.assign
+====================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: assign
+
+.. include:: tcdtree.ctree.assign.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

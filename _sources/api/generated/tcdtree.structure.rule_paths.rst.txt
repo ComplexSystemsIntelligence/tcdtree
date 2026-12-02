@@ -1,0 +1,12 @@
+﻿tcdtree.structure.rule\_paths
+=============================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: rule_paths
+
+.. include:: tcdtree.structure.rule_paths.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

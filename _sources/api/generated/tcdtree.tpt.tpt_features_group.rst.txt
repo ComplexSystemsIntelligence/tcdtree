@@ -1,0 +1,12 @@
+﻿tcdtree.tpt.tpt\_features\_group
+================================
+
+.. currentmodule:: tcdtree.tpt
+
+.. autofunction:: tpt_features_group
+
+.. include:: tcdtree.tpt.tpt_features_group.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

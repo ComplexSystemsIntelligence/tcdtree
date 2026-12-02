@@ -1,0 +1,12 @@
+﻿tcdtree.viz.plot\_risk\_sets
+============================
+
+.. currentmodule:: tcdtree.viz
+
+.. autofunction:: plot_risk_sets
+
+.. include:: tcdtree.viz.plot_risk_sets.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

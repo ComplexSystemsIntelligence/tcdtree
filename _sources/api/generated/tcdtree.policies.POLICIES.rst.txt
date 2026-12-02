@@ -1,0 +1,6 @@
+﻿tcdtree.policies.POLICIES
+=========================
+
+.. currentmodule:: tcdtree.policies
+
+.. autodata:: POLICIES

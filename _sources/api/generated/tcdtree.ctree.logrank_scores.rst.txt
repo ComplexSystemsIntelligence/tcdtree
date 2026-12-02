@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.logrank\_scores
+=============================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: logrank_scores
+
+.. include:: tcdtree.ctree.logrank_scores.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

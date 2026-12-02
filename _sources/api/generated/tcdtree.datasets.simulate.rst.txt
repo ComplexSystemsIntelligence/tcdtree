@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.simulate
+=========================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: simulate
+
+.. include:: tcdtree.datasets.simulate.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

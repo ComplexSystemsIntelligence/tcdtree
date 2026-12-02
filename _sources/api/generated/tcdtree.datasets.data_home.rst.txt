@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.data\_home
+===========================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: data_home
+
+.. include:: tcdtree.datasets.data_home.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

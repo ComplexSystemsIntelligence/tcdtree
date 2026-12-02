@@ -1,0 +1,12 @@
+﻿tcdtree.evaluation.paired\_differences
+======================================
+
+.. currentmodule:: tcdtree.evaluation
+
+.. autofunction:: paired_differences
+
+.. include:: tcdtree.evaluation.paired_differences.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>
