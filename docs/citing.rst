@@ -7,7 +7,11 @@ If you use tcdtree, please cite the paper and the software:
   estimation on shrinking risk sets (submitted, 2026).
 
   L. Gadár, J. Abonyi. *tcdtree: temporally consistent decision trees in Python*, version 1.0,
-  2026. https://github.com/ComplexSystemsIntelligence/tcdtree
+  Zenodo, 2026. https://doi.org/10.5281/zenodo.24734690
+
+The DOI https://doi.org/10.5281/zenodo.24734689 always resolves to the latest version. The package is
+installed from PyPI with ``pip install tcdtree``; the source is at
+https://github.com/ComplexSystemsIntelligence/tcdtree.
 
 The split selection follows the conditional-inference framework of Hothorn, Hornik and Zeileis
 (*Journal of Computational and Graphical Statistics* 15, 2006, 651–674); the OULAD data are by
