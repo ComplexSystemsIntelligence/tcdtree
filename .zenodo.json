@@ -1,21 +1,53 @@
 {
   "title": "tcdtree: temporally consistent decision trees in Python",
   "upload_type": "software",
-  "description": "<p><b>tcdtree</b> implements the temporally consistent decision tree (TCDT), a single staged tree whose stages follow the decision times of a process observed on a shrinking risk set. Each stage uses only what is known at its decision time, its subtrees are learned by conditional inference from the objects still undecided and at risk, and its cells raise the alarm, defer the decision or clear the object. In hazard mode the same tree, with log-rank splits and Kaplan-Meier cells, is a discrete-time survival model for censored follow-up that reduces to the Kaplan-Meier estimator without splits.</p><p>The package implements the evaluation protocol of the accompanying paper (timely and ahead sensitivity, calendar lead, matched alarm workloads, labels known at deployment), the reference policies (tree, logistic and forest cascades, landmark survival trees, unconstrained trees fitted in retrospect and applied at the end of the window or online), state tables built from raw event logs, the synthetic, PBC and OULAD data of the paper, an interactive dashboard, and the scripts that recompute every published number.</p>",
+  "description": "<p><b>tcdtree</b> implements the temporally consistent decision tree (TCDT), a single staged tree whose stages follow the decision times of a process observed on a shrinking risk set. Each stage uses only what is known at its decision time, its subtrees are learned by conditional inference from the objects still undecided and at risk, and its cells raise the alarm, defer the decision or clear the object. In hazard mode the same tree, with log-rank splits and Kaplan-Meier cells, is a discrete-time survival model for censored follow-up that reduces to the Kaplan-Meier estimator without splits.</p><p>The package implements the evaluation protocol of the accompanying paper (timely and ahead sensitivity, calendar lead, matched alarm workloads, labels known at deployment), the reference policies (tree, logistic and forest cascades, landmark survival trees, unconstrained trees fitted in retrospect and applied at the end of the window or online), state tables built from raw event logs, the synthetic, PBC and OULAD data of the paper, an interactive dashboard, and the illustrative applications of the article (synthetic processes, online learning, clinical follow-up, student dropout) with the scripts that recompute its results on the public data.</p>",
   "notes": "Code: MIT License. Documentation: https://complexsystemsintelligence.github.io/tcdtree. Supported by the National Research, Development and Innovation Office of Hungary (NKFIH) through the project ADVANCED_26 157695.",
   "creators": [
-    {"name": "Gadár, László", "affiliation": "University of Pannonia, Veszprém, Hungary"},
-    {"name": "Abonyi, János", "affiliation": "University of Pannonia, Veszprém, Hungary", "orcid": "0000-0001-8593-1493"}
+    {
+      "name": "Gadár, László",
+      "affiliation": "HUN-REN-PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0003-2581-7917"
+    },
+    {
+      "name": "Abonyi, János",
+      "affiliation": "HUN-REN-PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0001-8593-1493"
+    }
   ],
   "language": "eng",
   "license": "mit",
   "access_right": "open",
-  "keywords": ["decision trees", "early warning", "temporal consistency", "discrete-time survival analysis",
-               "conditional inference trees", "censoring", "student dropout", "learning analytics", "Python"],
+  "keywords": [
+    "decision trees",
+    "early warning",
+    "temporal consistency",
+    "discrete-time survival analysis",
+    "conditional inference trees",
+    "censoring",
+    "student dropout",
+    "learning analytics",
+    "Python"
+  ],
   "related_identifiers": [
-    {"identifier": "https://complexsystemsintelligence.github.io/tcdtree", "relation": "isDocumentedBy"},
-    {"identifier": "https://github.com/ComplexSystemsIntelligence/tcdtree", "relation": "isSupplementTo"},
-    {"identifier": "10.1198/106186006X133933", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.1038/sdata.2017.171", "relation": "references", "scheme": "doi"}
-  ]
+    {
+      "identifier": "https://complexsystemsintelligence.github.io/tcdtree",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "https://github.com/ComplexSystemsIntelligence/tcdtree",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "10.1198/106186006X133933",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/sdata.2017.171",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "version": "1.0"
 }
