@@ -1,4 +1,4 @@
-# Reproducing the paper
+# Illustrative applications: analysis scripts of the article
 
 L. Gadár, J. Abonyi: *Temporally consistent decision trees for early warning and hazard
 estimation on shrinking risk sets.*
@@ -22,7 +22,7 @@ its preamble and the cells of its tables) and writes `results_r3/paper_number_ch
 (status *match*, *differ* or *not computed*). The OULAD archive is downloaded once from the UCI
 Machine Learning Repository and verified by SHA-256; the PBC table is downloaded from the Rdatasets
 mirror and verified by its fingerprint. The same run is available as the GitHub Actions workflow
-*reproduce the paper*.
+*illustrative applications (full rerun)*.
 
 The time-penalised tree (Valla 2024) needs scikit-longitudinal 0.1.10, which runs on Python 3.10
 only. Point `SKLONG_PYTHON` to such an interpreter to rerun it; otherwise the paper's TpT result
