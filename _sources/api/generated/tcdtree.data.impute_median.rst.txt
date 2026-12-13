@@ -1,0 +1,12 @@
+﻿tcdtree.data.impute\_median
+===========================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: impute_median
+
+.. include:: tcdtree.data.impute_median.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

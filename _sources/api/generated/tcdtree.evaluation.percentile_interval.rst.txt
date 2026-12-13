@@ -1,0 +1,12 @@
+﻿tcdtree.evaluation.percentile\_interval
+=======================================
+
+.. currentmodule:: tcdtree.evaluation
+
+.. autofunction:: percentile_interval
+
+.. include:: tcdtree.evaluation.percentile_interval.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,12 @@
+﻿tcdtree.reproduce.reproduce\_synthetic
+======================================
+
+.. currentmodule:: tcdtree.reproduce
+
+.. autofunction:: reproduce_synthetic
+
+.. include:: tcdtree.reproduce.reproduce_synthetic.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

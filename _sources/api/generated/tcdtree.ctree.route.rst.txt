@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.route
+===================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: route
+
+.. include:: tcdtree.ctree.route.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

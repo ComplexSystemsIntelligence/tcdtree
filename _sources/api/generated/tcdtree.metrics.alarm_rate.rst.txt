@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.alarm\_rate
+===========================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: alarm_rate
+
+.. include:: tcdtree.metrics.alarm_rate.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

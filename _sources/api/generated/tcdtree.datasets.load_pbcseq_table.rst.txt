@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.load\_pbcseq\_table
+====================================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: load_pbcseq_table
+
+.. include:: tcdtree.datasets.load_pbcseq_table.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

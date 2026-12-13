@@ -1,0 +1,12 @@
+﻿tcdtree.tpt.sklearn\_tree\_to\_node
+===================================
+
+.. currentmodule:: tcdtree.tpt
+
+.. autofunction:: sklearn_tree_to_node
+
+.. include:: tcdtree.tpt.sklearn_tree_to_node.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

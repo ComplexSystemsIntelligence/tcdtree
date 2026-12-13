@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.event\_fate
+===========================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: event_fate
+
+.. include:: tcdtree.metrics.event_fate.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

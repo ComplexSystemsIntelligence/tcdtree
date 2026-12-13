@@ -1,0 +1,12 @@
+﻿tcdtree.structure.tci
+=====================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: tci
+
+.. include:: tcdtree.structure.tci.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

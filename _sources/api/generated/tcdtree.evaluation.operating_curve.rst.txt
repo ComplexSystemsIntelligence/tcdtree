@@ -1,0 +1,12 @@
+﻿tcdtree.evaluation.operating\_curve
+===================================
+
+.. currentmodule:: tcdtree.evaluation
+
+.. autofunction:: operating_curve
+
+.. include:: tcdtree.evaluation.operating_curve.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

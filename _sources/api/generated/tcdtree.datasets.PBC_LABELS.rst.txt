@@ -1,0 +1,6 @@
+﻿tcdtree.datasets.PBC\_LABELS
+============================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autodata:: PBC_LABELS

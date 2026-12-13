@@ -1,0 +1,282 @@
+:orphan:
+
+Example gallery
+===============
+
+Runnable examples of :mod:`tcdtree`, from a first staged tree to the evaluation protocol,
+history-dependent processes, the hazard mode and real applications. Every example can be
+downloaded as a script or notebook, or opened in Colab or Binder.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+First steps
+-----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Objects pass through four periods; in each period they attempt new tasks, and after period k they leave with a probability that depends on the first task of that period (the key task). Decisions are taken after every period on the objects still at risk.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_01_first_tree_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_01_first_tree`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A first temporally consistent decision tree</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In practice the state tables are built from an event log: records with an object, a time, a variable and a value, and one exit per object. The state of a variable at t_k is its last record available by t_k; an object is at risk at t_k while it has not left. tcdtree.StagedData.from_event_log does exactly this, so nothing recorded after a decision time can enter the decision.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_02_event_log_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_02_event_log`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">From an event log to a staged tree</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Timing-aware evaluation
+-----------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A tree fitted to the retrospective table — every variable at every decision time — can only be assembled after the last decision time. For objects that left early, the table holds entries that stand in for observations never made, and these entries encode the departure. Evaluated at the end of the window such a tree looks excellent; applied online it flags few events while they can still be acted on.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_protocol/images/thumb/sphx_glr_plot_01_retrospective_trap_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_protocol/plot_01_retrospective_trap`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Accurate at the end of the window, late in practice</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A fixed threshold gives every policy a different share of flagged objects. A fair comparison fixes the workload: for each target, the threshold of each policy is chosen by cross-validation on the training objects only (the TCDT and the filtered cascade are refitted for every threshold, because their later trees depend on it).">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_protocol/images/thumb/sphx_glr_plot_02_matched_workload_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_protocol/plot_02_matched_workload`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Comparing policies at the same alarm workload</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+When the earlier path matters
+-----------------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="A cascade of one tree per decision time can be written as one staged tree in which all deferred cells share the same later subtree (the filtered cascade). The TCDT instead grows a subtree in every deferred cell, so the rule applied at t_2 may depend on how an object arrived. In process H the task that drives later departures depends on the period-1 cell; in process P it is the same for everybody.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_paths/images/thumb/sphx_glr_plot_01_history_dependence_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_paths/plot_01_history_dependence`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Separate subtrees when the later rule depends on the path</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Hazard mode
+-----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The sequential Mayo Clinic data on primary biliary cirrhosis follow 312 patients; decisions are taken at enrolment and after one, two and three years. Patients are censored or transplanted at arbitrary times during follow-up. In hazard mode no cell is final: splits use log-rank scores and every cell carries the Kaplan-Meier hazard of its year, so the tree without splits reproduces the Kaplan-Meier estimate.">
+
+.. only:: html
+
+  .. image:: /auto_examples/04_hazard/images/thumb/sphx_glr_plot_01_pbc_hazard_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/04_hazard/plot_01_pbc_hazard`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hazard mode on censored clinical follow-up</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Applications
+------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The Open University Learning Analytics Dataset records 32,593 registrations in seven distance-learning modules. Decisions are taken 30, 60, 120 and 180 days after the start; a registration is at risk while the student has not unregistered; the event is a final result of withdrawn or fail. The archive (47 MB) is downloaded once from the UCI Machine Learning Repository and checked against the SHA-256 of the archive used in the paper.">
+
+.. only:: html
+
+  .. image:: /auto_examples/05_applications/images/thumb/sphx_glr_oulad_early_warning_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/05_applications/oulad_early_warning`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Early warning in online learning (OULAD)</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /auto_examples/01_basics/index.rst
+   /auto_examples/02_protocol/index.rst
+   /auto_examples/03_paths/index.rst
+   /auto_examples/04_hazard/index.rst
+   /auto_examples/05_applications/index.rst
+
+
+.. only:: html
+
+  .. container:: sphx-glr-footer sphx-glr-footer-gallery
+
+    .. container:: sphx-glr-download sphx-glr-download-python
+
+      :download:`Download all examples in Python source code: auto_examples_python.zip </auto_examples/auto_examples_python.zip>`
+
+    .. container:: sphx-glr-download sphx-glr-download-jupyter
+
+      :download:`Download all examples in Jupyter notebooks: auto_examples_jupyter.zip </auto_examples/auto_examples_jupyter.zip>`
+
+
+.. only:: html
+
+ .. rst-class:: sphx-glr-signature
+
+    `Gallery generated by Sphinx-Gallery <https://sphinx-gallery.github.io>`_

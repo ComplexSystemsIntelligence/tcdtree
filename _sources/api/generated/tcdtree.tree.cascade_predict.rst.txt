@@ -1,0 +1,12 @@
+﻿tcdtree.tree.cascade\_predict
+=============================
+
+.. currentmodule:: tcdtree.tree
+
+.. autofunction:: cascade_predict
+
+.. include:: tcdtree.tree.cascade_predict.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

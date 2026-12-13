@@ -1,0 +1,12 @@
+﻿tcdtree.policies.wide\_table\_builder
+=====================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: wide_table_builder
+
+.. include:: tcdtree.policies.wide_table_builder.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

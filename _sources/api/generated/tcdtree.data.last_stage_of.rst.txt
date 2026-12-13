@@ -1,0 +1,12 @@
+﻿tcdtree.data.last\_stage\_of
+============================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: last_stage_of
+
+.. include:: tcdtree.data.last_stage_of.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

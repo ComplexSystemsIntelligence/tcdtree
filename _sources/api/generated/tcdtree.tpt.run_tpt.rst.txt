@@ -1,0 +1,12 @@
+﻿tcdtree.tpt.run\_tpt
+====================
+
+.. currentmodule:: tcdtree.tpt
+
+.. autofunction:: run_tpt
+
+.. include:: tcdtree.tpt.run_tpt.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

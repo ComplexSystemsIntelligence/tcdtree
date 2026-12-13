@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.lead\_time\_metrics
+===================================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: lead_time_metrics
+
+.. include:: tcdtree.metrics.lead_time_metrics.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,6 @@
+﻿tcdtree.policies.TIME\_RESPECTING
+=================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autodata:: TIME_RESPECTING

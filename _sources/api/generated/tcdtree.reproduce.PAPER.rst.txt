@@ -1,0 +1,6 @@
+﻿tcdtree.reproduce.PAPER
+=======================
+
+.. currentmodule:: tcdtree.reproduce
+
+.. autodata:: PAPER

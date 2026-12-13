@@ -1,0 +1,6 @@
+﻿tcdtree.datasets.OULAD\_TIMES
+=============================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autodata:: OULAD_TIMES

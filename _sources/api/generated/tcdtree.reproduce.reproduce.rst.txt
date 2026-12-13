@@ -1,0 +1,12 @@
+﻿tcdtree.reproduce.reproduce
+===========================
+
+.. currentmodule:: tcdtree.reproduce
+
+.. autofunction:: reproduce
+
+.. include:: tcdtree.reproduce.reproduce.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

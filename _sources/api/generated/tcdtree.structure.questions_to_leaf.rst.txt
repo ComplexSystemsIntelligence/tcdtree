@@ -1,0 +1,12 @@
+﻿tcdtree.structure.questions\_to\_leaf
+=====================================
+
+.. currentmodule:: tcdtree.structure
+
+.. autofunction:: questions_to_leaf
+
+.. include:: tcdtree.structure.questions_to_leaf.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

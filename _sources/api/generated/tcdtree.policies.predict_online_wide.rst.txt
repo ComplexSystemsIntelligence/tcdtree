@@ -1,0 +1,12 @@
+﻿tcdtree.policies.predict\_online\_wide
+======================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: predict_online_wide
+
+.. include:: tcdtree.policies.predict_online_wide.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

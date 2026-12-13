@@ -1,0 +1,12 @@
+﻿tcdtree.tikz.tree\_to\_tikz
+===========================
+
+.. currentmodule:: tcdtree.tikz
+
+.. autofunction:: tree_to_tikz
+
+.. include:: tcdtree.tikz.tree_to_tikz.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

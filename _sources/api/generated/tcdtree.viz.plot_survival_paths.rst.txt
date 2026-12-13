@@ -1,0 +1,12 @@
+﻿tcdtree.viz.plot\_survival\_paths
+=================================
+
+.. currentmodule:: tcdtree.viz
+
+.. autofunction:: plot_survival_paths
+
+.. include:: tcdtree.viz.plot_survival_paths.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

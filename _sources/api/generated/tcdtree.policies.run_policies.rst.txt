@@ -1,0 +1,12 @@
+﻿tcdtree.policies.run\_policies
+==============================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: run_policies
+
+.. include:: tcdtree.policies.run_policies.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

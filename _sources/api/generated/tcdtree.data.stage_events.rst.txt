@@ -1,0 +1,12 @@
+﻿tcdtree.data.stage\_events
+==========================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: stage_events
+
+.. include:: tcdtree.data.stage_events.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

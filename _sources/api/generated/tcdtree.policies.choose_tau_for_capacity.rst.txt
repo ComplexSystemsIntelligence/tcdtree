@@ -1,0 +1,12 @@
+﻿tcdtree.policies.choose\_tau\_for\_capacity
+===========================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: choose_tau_for_capacity
+
+.. include:: tcdtree.policies.choose_tau_for_capacity.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

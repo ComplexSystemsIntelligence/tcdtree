@@ -1,0 +1,12 @@
+﻿tcdtree.hazard.score\_hazards
+=============================
+
+.. currentmodule:: tcdtree.hazard
+
+.. autofunction:: score_hazards
+
+.. include:: tcdtree.hazard.score_hazards.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

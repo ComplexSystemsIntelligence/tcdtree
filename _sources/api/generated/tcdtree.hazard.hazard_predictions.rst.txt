@@ -1,0 +1,12 @@
+﻿tcdtree.hazard.hazard\_predictions
+==================================
+
+.. currentmodule:: tcdtree.hazard
+
+.. autofunction:: hazard_predictions
+
+.. include:: tcdtree.hazard.hazard_predictions.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

@@ -1,0 +1,48 @@
+
+
+.. _sphx_glr_auto_examples_04_hazard:
+
+Hazard mode
+-----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The sequential Mayo Clinic data on primary biliary cirrhosis follow 312 patients; decisions are taken at enrolment and after one, two and three years. Patients are censored or transplanted at arbitrary times during follow-up. In hazard mode no cell is final: splits use log-rank scores and every cell carries the Kaplan-Meier hazard of its year, so the tree without splits reproduces the Kaplan-Meier estimate.">
+
+.. only:: html
+
+  .. image:: /auto_examples/04_hazard/images/thumb/sphx_glr_plot_01_pbc_hazard_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/04_hazard/plot_01_pbc_hazard`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Hazard mode on censored clinical follow-up</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/04_hazard/plot_01_pbc_hazard
+

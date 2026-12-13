@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.timeliness\_metrics
+===================================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: timeliness_metrics
+
+.. include:: tcdtree.metrics.timeliness_metrics.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

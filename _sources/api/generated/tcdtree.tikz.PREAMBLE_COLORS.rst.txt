@@ -1,0 +1,6 @@
+﻿tcdtree.tikz.PREAMBLE\_COLORS
+=============================
+
+.. currentmodule:: tcdtree.tikz
+
+.. autodata:: PREAMBLE_COLORS

@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.association\_tests
+================================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: association_tests
+
+.. include:: tcdtree.ctree.association_tests.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

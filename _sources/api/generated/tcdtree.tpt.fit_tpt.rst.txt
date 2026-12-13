@@ -1,0 +1,12 @@
+﻿tcdtree.tpt.fit\_tpt
+====================
+
+.. currentmodule:: tcdtree.tpt
+
+.. autofunction:: fit_tpt
+
+.. include:: tcdtree.tpt.fit_tpt.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

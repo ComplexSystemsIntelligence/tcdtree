@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.make\_key\_task\_process
+=========================================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: make_key_task_process
+
+.. include:: tcdtree.datasets.make_key_task_process.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

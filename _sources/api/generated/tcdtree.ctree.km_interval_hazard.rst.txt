@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.km\_interval\_hazard
+==================================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: km_interval_hazard
+
+.. include:: tcdtree.ctree.km_interval_hazard.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

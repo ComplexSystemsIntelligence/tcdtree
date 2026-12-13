@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.interval\_brier
+===============================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: interval_brier
+
+.. include:: tcdtree.metrics.interval_brier.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

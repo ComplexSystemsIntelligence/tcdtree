@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.leaves
+====================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: leaves
+
+.. include:: tcdtree.ctree.leaves.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

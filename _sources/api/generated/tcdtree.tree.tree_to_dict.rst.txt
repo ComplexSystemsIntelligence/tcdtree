@@ -1,0 +1,12 @@
+﻿tcdtree.tree.tree\_to\_dict
+===========================
+
+.. currentmodule:: tcdtree.tree
+
+.. autofunction:: tree_to_dict
+
+.. include:: tcdtree.tree.tree_to_dict.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

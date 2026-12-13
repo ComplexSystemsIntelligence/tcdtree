@@ -1,0 +1,6 @@
+﻿tcdtree.ctree.FLAG
+==================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autodata:: FLAG

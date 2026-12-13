@@ -1,0 +1,6 @@
+﻿tcdtree.datasets.PBC\_TIMES
+===========================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autodata:: PBC_TIMES

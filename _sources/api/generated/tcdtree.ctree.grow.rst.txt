@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.grow
+==================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: grow
+
+.. include:: tcdtree.ctree.grow.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

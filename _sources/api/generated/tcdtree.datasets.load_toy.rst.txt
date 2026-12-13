@@ -1,0 +1,12 @@
+﻿tcdtree.datasets.load\_toy
+==========================
+
+.. currentmodule:: tcdtree.datasets
+
+.. autofunction:: load_toy
+
+.. include:: tcdtree.datasets.load_toy.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

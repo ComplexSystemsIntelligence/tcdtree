@@ -1,0 +1,12 @@
+﻿tcdtree.data.landmark\_person\_period
+=====================================
+
+.. currentmodule:: tcdtree.data
+
+.. autofunction:: landmark_person_period
+
+.. include:: tcdtree.data.landmark_person_period.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

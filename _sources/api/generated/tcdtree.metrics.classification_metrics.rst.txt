@@ -1,0 +1,12 @@
+﻿tcdtree.metrics.classification\_metrics
+=======================================
+
+.. currentmodule:: tcdtree.metrics
+
+.. autofunction:: classification_metrics
+
+.. include:: tcdtree.metrics.classification_metrics.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

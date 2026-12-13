@@ -1,0 +1,12 @@
+﻿tcdtree.ctree.best\_cut
+=======================
+
+.. currentmodule:: tcdtree.ctree
+
+.. autofunction:: best_cut
+
+.. include:: tcdtree.ctree.best_cut.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

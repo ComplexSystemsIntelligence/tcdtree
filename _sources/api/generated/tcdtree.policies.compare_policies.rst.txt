@@ -1,0 +1,12 @@
+﻿tcdtree.policies.compare\_policies
+==================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: compare_policies
+
+.. include:: tcdtree.policies.compare_policies.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

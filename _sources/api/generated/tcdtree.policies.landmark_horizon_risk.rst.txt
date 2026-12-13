@@ -1,0 +1,12 @@
+﻿tcdtree.policies.landmark\_horizon\_risk
+========================================
+
+.. currentmodule:: tcdtree.policies
+
+.. autofunction:: landmark_horizon_risk
+
+.. include:: tcdtree.policies.landmark_horizon_risk.examples
+
+.. raw:: html
+
+    <div class="clearer"></div>

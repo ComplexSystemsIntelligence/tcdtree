@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_01_basics:
+
+First steps
+-----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Objects pass through four periods; in each period they attempt new tasks, and after period k they leave with a probability that depends on the first task of that period (the key task). Decisions are taken after every period on the objects still at risk.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_01_first_tree_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_01_first_tree`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">A first temporally consistent decision tree</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="In practice the state tables are built from an event log: records with an object, a time, a variable and a value, and one exit per object. The state of a variable at t_k is its last record available by t_k; an object is at risk at t_k while it has not left. tcdtree.StagedData.from_event_log does exactly this, so nothing recorded after a decision time can enter the decision.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_basics/images/thumb/sphx_glr_plot_02_event_log_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_basics/plot_02_event_log`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">From an event log to a staged tree</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/01_basics/plot_01_first_tree
+   /auto_examples/01_basics/plot_02_event_log
+
