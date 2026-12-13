@@ -101,3 +101,8 @@ html_theme_options = {
 }
 html_context = {"github_user": "ComplexSystemsIntelligence", "github_repo": "tcdtree", "github_version": "main",
                 "doc_path": "docs"}
+
+# GoatCounter page-view counter (added by add_goatcounter.py)
+html_js_files = list(globals().get("html_js_files", [])) + [
+    ("https://gc.zgo.at/count.js", {"async": "async", "data-goatcounter": "https://complexsystemsintelligence.goatcounter.com/count"}),
+]
